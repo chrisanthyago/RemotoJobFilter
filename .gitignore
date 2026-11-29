@@ -1,0 +1,5 @@
+# Ignore version control system files
+.git
+
+# Ignore notes and documentation file
+notes.md

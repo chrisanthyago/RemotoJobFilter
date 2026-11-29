@@ -1,0 +1,26 @@
+{
+    "manifest_version": 3,
+    "name": "Extension for RemotoJob.com",
+    "description": "A Chrome extension for filter jobs from RemotoJob.com",
+    "version": "1.0",
+    "background": {
+        "service_worker": "background.js",
+        "_comment": "Define the background script that will run in the background. In this case, `background.js` is the script that will handle events and background logic for the extension. The link is displayed at `chrome://extensions/`: service worker"
+    },
+    "content_scripts": [
+        {
+            "matches": ["https://web.archive.org/web/20260829233225/https://remotojob.com/"],
+            "js": ["content.js"],
+            "_comment": "Define the script to be injected into pages matching the specified URL. In this case, it is injected into the RemotoJob.com homepage. The content_script.js script will run within the context of the web page."
+        }
+    ],
+    "action": {
+        "default_popup": "remoto_job.html",
+        "default_icon": {
+            "32": "icons/work_wireless_32.ico",
+            "48": "icons/work_wireless_48.ico",
+            "128": "icons/work_wireless_128.ico"
+        },
+        "_comment": "Define the extension's behavior, which includes a popup and an icon. The remote_job.html popup will appear when the user clicks the extension icon. Icons are specified in different sizes to accommodate display requirements."
+    }
+}

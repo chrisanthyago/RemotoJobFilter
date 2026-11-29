@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>RemotoJob Filter</title>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+	</head>
+	<body class="w3-light-green">
+		<div class="w3-main">
+			<div class="w3-container w3-green w3-padding-32">
+				<div id="divRows" class="w3-row">
+					<div class="w3-container w3-third">
+						<h5 class="w3-bottombar w3-border-yellow">Columna 1</h5>
+						<p>Language</p>
+						<p>Country</p>
+						<p>City</p>
+					</div>
+					<div class="w3-container w3-third">
+						<h5 class="w3-bottombar w3-border-orange">Columna 2</h5>
+						<p>Browser</p>
+						<p>OS</p>
+						<p>More</p>
+					</div>
+					<div class="w3-container w3-third">
+						<h5 class="w3-bottombar w3-border-red">Columna 3</h5>
+						<p>Users</p>
+						<p>Active</p>
+						<p>Geo</p>
+						<p>Interests</p>
+					</div>
+				</div>
+			</div>
+		</div>
+		
+		<script>
+			let divRows = document.getElementById("divRows");
+			
+			// Request JSON from the server by using an AJAX request
+			// Use the XMLHttpRequest to get data from the server
+			const xmlHttpRequest = new XMLHttpRequest();
+			xmlHttpRequest.open("GET", "remoto_job.json");
+			xmlHttpRequest.send();
+			xmlHttpRequest.onload = e => {
+				const jsonArrayJobs = JSON.parse(e.currentTarget.responseText);
+				console.log(jsonArrayJobs);
+				
+				let jsonArrayJobsFilter = jsonArrayJobs.flatMap(element => element.job_tags).filter(
+					(element, index, array) => array.indexOf(element) === index
+				);
+				console.log(jsonArrayJobsFilter);
+			}
+		</script>
+	</body>
+</html>
