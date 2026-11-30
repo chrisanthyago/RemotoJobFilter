@@ -1,0 +1,186 @@
+body, h1, h2, h3, h4, h5, h6 {
+    font-family: "Lato", sans-serif;
+}
+
+html, body {
+    height: 100%;
+    color: #777;
+    line-height: 2.0;
+}
+
+.w3-wide {
+    letter-spacing: 10px;
+}
+
+.w3-hover-opacity {
+    cursor: pointer;
+}
+
+.w3-theme-gradient {
+    color: #000 !important;
+    background: -webkit-linear-gradient(top,#64B5F6 25%,#42A5F5 75%);
+}
+.w3-theme-gradient {
+    color: #000 !important;
+    background: -moz-linear-gradient(top,#64B5F6 25%,#42A5F5 75%);
+}
+.w3-theme-gradient {
+    color: #000 !important;
+    background: -o-linear-gradient(top,#64B5F6 25%,#42A5F5 75%);
+}
+.w3-theme-gradient {
+    color: #000 !important;
+    background: -ms-linear-gradient(top,#64B5F6 25%,#42A5F5 75%);
+}
+.w3-theme-gradient {
+    color: #000 !important;
+    background: linear-gradient(top,#64B5F6 25%,#42A5F5 75%);
+}
+
+/* Create a Parallax Effect */
+.bgimg-1, .bgimg-2, .bgimg-3, .bgimg-4, .bgimg-5 {
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100%;
+}
+
+/* First image (Product) */
+.bgimg-1 {
+    background-image: url("https://www.w3schools.com/w3images/app.jpg");
+}
+
+/* Second image (Enterprise) */
+.bgimg-2 {
+    background-image: url("https://www.w3schools.com/w3images/mac.jpg");
+}
+
+/* Third image (Logo. Full height) */
+.bgimg-3 {
+    background-image: url("https://www.w3schools.com/w3images/parallax1.jpg");
+}
+
+/* Fourth image (About) */
+.bgimg-4 {
+    background-image: url("https://www.w3schools.com/w3images/parallax2.jpg");
+}
+
+/* Fifth image (Contact) */
+.bgimg-5 {
+    background-image: url("https://www.w3schools.com/w3images/parallax3.jpg");
+}
+
+/* Turn off parallax scrolling on small tablets and phones */
+@media only screen and (max-width: 320px) {
+    .bgimg-2, .bgimg-3, .bgimg-4, .bgimg-5 {
+        background-attachment: scroll;
+    }
+}
+
+body > a#btnGoToTop {
+    position: fixed;
+    bottom: 12px;
+    right: 12px;
+    z-index: 98;
+}
+
+div#navBar > div.w3-col:nth-of-type(1) {
+    width: 466px;
+}
+
+div#navBar > div.w3-col:nth-of-type(2) {
+    width: 46px;
+}
+
+div#navBar > div.w3-rest > input[type=text] {
+    width: 77px;
+    padding: 7px 8px;
+}
+
+div#home > div.w3-animate-opacity {
+    display: none;
+}
+
+div#home > div.w3-animate-opacity > div.w3-display-left {
+    width: 35%;
+}
+
+div#product > div.w3-cell-row > div.w3-cell-middle > img {
+    min-width: 335px;
+}
+
+div#download {
+    z-index: 99;
+}
+
+div#enterprise > div.w3-row-padding > div.w3-col > div.w3-card > img {
+    width: 100%;
+}
+
+/* Estilo base de los elementos */
+div#enterprise > div.w3-center > div.w3-third {
+    transition: transform 0.3s ease; /* Transición para un efecto suave */
+}
+
+/* Cuando un elemento está en hover */
+div#enterprise > div.w3-center > div.w3-third:hover {
+    transform: scale(1.08); /* Agrandar el elemento al 108% */
+}
+
+/* Cuando el elemento interno es un hijo del elemento que está en hover */
+div#enterprise > div.w3-center > div.w3-third:hover ul.w3-ul > li.w3-theme-l3,
+div#enterprise > div.w3-center > div.w3-third:hover ul.w3-ul > li.w3-light-grey > button.w3-button {
+    background: -webkit-linear-gradient(top,#64B5F6 25%,#42A5F5 75%);
+    background: -moz-linear-gradient(top,#64B5F6 25%,#42A5F5 75%);
+    background: -o-linear-gradient(top,#64B5F6 25%,#42A5F5 75%);
+    background: -ms-linear-gradient(top,#64B5F6 25%,#42A5F5 75%);
+    background: linear-gradient(top,#64B5F6 25%,#42A5F5 75%);
+}
+
+div.bgimg-3 > div.w3-display-middle {
+    white-space: nowrap;
+}
+
+/* Work 1 */
+div#work > div.w3-row > div.w3-col > img {
+    width: 100%;
+    margin-bottom: -6px;
+    opacity: 0.8;
+    cursor: pointer;
+}
+
+div#work > div.w3-row > div.w3-col > img:hover {
+    opacity: 1;
+}
+
+/* Work 2 */
+div#work > div.w3-row-padding > div.w3-col > img {
+    width: 100%;
+}
+
+div#modal {
+    z-index: 99;
+}
+
+div#about > div.w3-container > div > img.w3-circle {
+    width: 80px;
+}
+
+div#contact > div.w3-row > div.w3-col > img {
+    width: 100%;
+}
+
+div#contact > div.w3-row > div.w3-col > div.w3-large > span {
+    white-space: nowrap;
+}
+
+div#contact > div.w3-row > div.w3-col > form > div.w3-row-padding {
+    margin: 0px -16px;
+}
+
+@media only screen and (max-width: 600px) {
+    div#navBar > div.w3-col:nth-of-type(1) {
+        width: 73px;
+    }
+}
