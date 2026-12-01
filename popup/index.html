@@ -3,898 +3,824 @@
     <head>
         <title>RemotoJob Filter</title>
         <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta
             http-equiv="Content-Security-Policy"
             content="
                 default-src 'self';
-                style-src 'self' https://www.w3schools.com https://fonts.googleapis.com https://cdnjs.cloudflare.com;
-                script-src 'self';
-                font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com;
-                img-src 'self'  https://www.w3schools.com;">
-        <link rel="icon" type="image/x-icon" href="../icons/work_wireless_32.ico">
+                style-src 'self' https://www.w3schools.com https://fonts.googleapis.com;
+                font-src 'self' https://fonts.gstatic.com;
+                script-src 'self';">
+        <link rel="icon" type="image/png" href="../icons/digital_nomad_32.png" sizes="32x32">
+        <link rel="icon" type="image/png" href="../icons/digital_nomad_16.png" sizes="16x16">
+        <link rel="apple-touch-icon" href="../icons/digital_nomad_180.png" sizes="180x180">
+        <link rel="shortcut icon" type="image/x-icon" href="../icons/digital_nomad_32.ico">
+        <link rel="preconect" href="https://www.w3schools.com">
+        <link rel="preconect" href="https://fonts.googleapis.com">
+        <link rel="preconect" href="fonts.gstatic.com" crossorigin>
         <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
         <link rel="stylesheet" href="https://www.w3schools.com/lib/w3-theme-blue.css">
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&family=Comfortaa:wght@400;700&display=swap">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,700,1,200&display=block">
         <link rel="stylesheet" href="./index.css">
     </head>
     <body>
         <!-- Navbar (sit on top) -->
         <div class="w3-top">
-            <!-- color -->
             <div id="navBar" class="w3-bar w3-row w3-text-black">
+                <!-- 501.38 -->
                 <div class="w3-col">
-                    <!-- color -->
-                    <!-- 71.86 -->
-                    <a href="#product" class="w3-bar-item w3-button w3-hover-light-blue w3-ripple">Home</a>
-                    <!-- 119.00 -->
-                    <a href="#enterprise" class="w3-bar-item w3-button w3-hide-small w3-hover-light-blue w3-ripple"><i class="fa fa-industry"></i> Enterprise</a>
-                    <!-- 113.58 -->
-                    <a href="#products" class="w3-bar-item w3-button w3-hide-small w3-hover-light-blue w3-ripple"><i class="fa fa-cubes"></i> Products</a>
-                    <!-- 86.48 -->
-                    <a href="#about" class="w3-bar-item w3-button w3-hide-small w3-hover-light-blue w3-ripple"><i class="fa fa-user"></i> About</a>
-                    <!-- 102.66 -->
-                    <a href="#contact" class="w3-bar-item w3-button w3-hide-small w3-hover-light-blue w3-ripple"><i class="fa fa-envelope"></i> Contact</a>
-                    <!-- 493.58 -->
+                    <!-- 67.67 -->
+                    <a href="#product" class="w3-bar-item w3-button w3-hover-theme w3-ripple">Filter</a>
+                    <a href="#enterprise" class="w3-bar-item w3-button w3-hover-theme w3-ripple w3-hide-small">
+                        <span class="material-symbols-outlined w3-large">corporate_fare</span> Enterprise
+                    </a>
+                    <a href="#products" class="w3-bar-item w3-button w3-hover-theme w3-ripple w3-hide-small">
+                        <span class="material-symbols-outlined w3-large">apps</span> Products
+                    </a>
+                    <a href="#about" class="w3-bar-item w3-button w3-hover-theme w3-ripple w3-hide-small">
+                        <span class="material-symbols-outlined w3-large">person</span> About
+                    </a>
+                    <a href="#contact" class="w3-bar-item w3-button w3-hover-theme w3-ripple w3-hide-small">
+                        <span class="material-symbols-outlined w3-large">mail</span> Contact
+                    </a>
                 </div>
                 <div class="w3-col w3-right">
-                    <!-- color -->
-                    <a id="btnNavBlock" class="w3-bar-item w3-button w3-hide-medium w3-hide-large w3-hover-light-blue w3-ripple" title="Toggle Navigation Menu">
-                        <i class="fa fa-bars"></i>
+                    <!-- 50 -->
+                    <a id="btnNavBlock" class="w3-bar-item w3-button w3-hover-theme w3-ripple w3-hide-medium w3-hide-large" title="Toggle Navigation Menu">
+                        <span class="material-symbols-outlined w3-large">menu</span>
                     </a>
-                    <!-- color -->
-                    <a id="btnSearch" class="w3-bar-item w3-button w3-hide-small w3-hover-light-blue w3-ripple"><i class="fa fa-search"></i></a>
+                    <!-- 50 -->
+                    <a id="btnSearch" class="w3-bar-item w3-button w3-hover-theme w3-ripple w3-hide-small">
+                        <span class="material-symbols-outlined w3-large">search</span>
+                    </a>
                 </div>
                 <div class="w3-rest">
-                    <input id="txtSearch" type="text" class="w3-bar-item w3-input w3-hide w3-animate-input w3-border w3-right" name="search" placeholder="Search...">
+                    <!-- 77 -->
+                    <input id="txtSearch" type="text" class="w3-bar-item w3-input w3-right w3-border w3-border-theme w3-animate-input w3-hide" name="search" placeholder="Search...">
                 </div>
             </div>
 
             <!-- Navbar on small screens -->
             <!-- color -->
-            <div id="navBlock" class="w3-bar-block w3-hide w3-white w3-animate-right w3-border">
-                <!-- color -->
-                <a href="#enterprise" class="w3-bar-item w3-button w3-hover-light-blue w3-ripple"><i class="fa fa-industry fa-fw"></i> Enterprise</a>
-                <a href="#products" class="w3-bar-item w3-button w3-hover-light-blue w3-ripple"><i class="fa fa-cubes fa-fw"></i> Products</a>
-                <a href="#about" class="w3-bar-item w3-button w3-hover-light-blue w3-ripple"><i class="fa fa-user fa-fw"></i> About</a>
-                <a href="#contact" class="w3-bar-item w3-button w3-hover-light-blue w3-ripple"><i class="fa fa-envelope fa-fw"></i> Contact</a>
-                <a class="w3-bar-item w3-button w3-hover-light-blue w3-ripple"><i class="fa fa-search fa-fw"></i> Search</a>
+            <div id="navBlock" class="w3-bar-block w3-white w3-border w3-animate-right w3-hide">
+                <a href="#enterprise" class="w3-bar-item w3-button w3-hover-theme w3-ripple">
+                    <span class="material-symbols-outlined w3-large">corporate_fare</span> Enterprise
+                </a>
+                <a href="#products" class="w3-bar-item w3-button w3-hover-theme w3-ripple">
+                    <span class="material-symbols-outlined w3-large">apps</span> Products
+                </a>
+                <a href="#about" class="w3-bar-item w3-button w3-hover-theme w3-ripple">
+                    <span class="material-symbols-outlined w3-large">person</span> About
+                </a>
+                <a href="#contact" class="w3-bar-item w3-button w3-hover-theme w3-ripple">
+                    <span class="material-symbols-outlined w3-large">mail</span> Contact
+                </a>
+                <a class="w3-bar-item w3-button w3-hover-theme w3-ripple">
+                    <span class="material-symbols-outlined w3-large">search</span> Search
+                </a>
             </div>
         </div>
 
         <!-- First Parallax Image with Slideshow -->
-        <div id="productSlide" class="bg-img-1 w3-display-container w3-center">
-            <div class="w3-animate-opacity">
-                <!-- <img src="https://www.w3schools.com/w3images/app.jpg" class="w3-image" alt="Image 1" width="1500" height="1000"> -->
-                <div class="w3-display-left w3-padding w3-hide-small">
-                    <!-- color -->
-                    <div class="w3-black w3-opacity w3-hover-opacity-off w3-padding-large w3-round-large">
-                        <!-- color -->
-                        <h4 class="w3-xlarge w3-text-theme">Take photos with our app</h4>
-                        <hr class="w3-opacity">
-                        <p>Super simple installment: free of charge</p>
-                        <p>
-                            <!-- color -->
-                            <button class="w3-button w3-block w3-round w3-theme-gradient w3-hover-opacity open-download">
-                                Download <i class="fa fa-android"></i> <i class="fa fa-apple"></i> <i class="fa fa-windows w3-hide-medium"></i>
-                            </button>
-                        </p>
-                    </div>
+        <div id="productHero" class="w3-display-container w3-center w3-large w3-animate-opacity">
+            <!-- Download Buttons -->
+            <div class="w3-display-left w3-padding w3-hide-small">
+                <div class="w3-theme-light w3-opacity-min w3-hover-opacity-off w3-padding w3-round-large">
+                    <h4 class="w3-xlarge w3-text-theme">Agile and Efficient</h4>
+                    <hr class="w3-border-theme">
+                    <p>Time savings and extreme efficiency.</p>
+                    <p>
+                        <button class="w3-button w3-block w3-theme-gradient w3-hover-theme w3-padding-large w3-round w3-ripple open-download">
+                            Download <svg class="w3-xlarge" fill="currentColor" width="1em" height="1em"><use href="./img/sprite.svg#chrome"></use></svg>
+                        </button>
+                    </p>
                 </div>
             </div>
-            <div class="w3-animate-opacity">
-                <!-- <img src="https://www.w3schools.com/w3images/app2.jpg" class="w3-image" alt="Image 2" width="1500" height="1000"> -->
-                <div class="w3-display-left w3-padding w3-hide-small">
+            <div class="w3-display-left w3-padding w3-hide-small">
+                <div class="w3-theme-light w3-opacity-min w3-hover-opacity-off w3-padding w3-round-large">
                     <!-- color -->
-                    <div class="w3-black w3-opacity w3-hover-opacity-off w3-padding-large w3-round-large">
-                        <!-- color -->
-                        <h4 class="w3-xlarge w3-text-green"><b>CLICK!</b> Fast and Easy</h4>
-                        <hr class="w3-opacity">
-                        <p>Choose from thousands of features</p>
-                        <p>
-                            <!-- color -->
-                            <button class="w3-button w3-block w3-round w3-green w3-hover-light-green w3-ripple open-download">
-                                Download <i class="fa fa-android"></i> <i class="fa fa-apple"></i> <i class="fa fa-windows w3-hide-medium"></i>
-                            </button>
-                        </p>
-                    </div>
+                    <h4 class="w3-xlarge w3-text-green">Tailored and Direct</h4>
+                    <hr class="w3-border-green">
+                    <p>Complete customization of the search.</p>
+                    <p>
+                        <button class="w3-button w3-block w3-green w3-text-black w3-hover-green w3-padding-large w3-round w3-ripple open-download">
+                            Download <svg class="w3-xlarge" fill="currentColor" width="1em" height="1em"><use href="./img/sprite.svg#chrome"></use></svg>
+                        </button>
+                    </p>
                 </div>
             </div>
-            <div class="w3-animate-opacity">
-                <!-- <img src="https://www.w3schools.com/w3images/app4.jpg" class="w3-image" alt="Image 3" width="1500" height="1000"> -->
-                <div class="w3-display-left w3-padding w3-hide-small">
+            <div class="w3-display-left w3-padding w3-hide-small">
+                <div class="w3-theme-light w3-opacity-min w3-hover-opacity-off w3-padding w3-round-large">
                     <!-- color -->
-                    <div class="w3-black w3-opacity w3-hover-opacity-off w3-padding-large w3-round-large">
-                        <!-- color -->
-                        <h4 class="w3-xlarge w3-text-red">Smart Design</h4>
-                        <hr class="w3-opacity">
-                        <p>Customize photos as you go</p>
-                        <p>
-                            <!-- color -->
-                            <button class="w3-button w3-block w3-round w3-red w3-hover-deep-orange w3-hover-text-black w3-ripple open-download">
-                                Download <i class="fa fa-android"></i> <i class="fa fa-apple"></i> <i class="fa fa-windows w3-hide-medium"></i>
-                            </button>
-                        </p>
-                    </div>
+                    <h4 class="w3-xlarge w3-text-red">Intuitive and Practical</h4>
+                    <hr class="w3-border-red">
+                    <p>Smart job market discovery.</p>
+                    <p>
+                        <button class="w3-button w3-block w3-red w3-text-black w3-hover-red w3-padding-large w3-round w3-ripple open-download">
+                            Download <svg class="w3-xlarge" fill="currentColor" width="1em" height="1em"><use href="./img/sprite.svg#chrome"></use></svg>
+                        </button>
+                    </p>
                 </div>
             </div>
-            <!-- color -->
-            <button id="btnDownload" class="w3-button w3-round w3-theme-gradient w3-display-left w3-margin-left w3-hide-medium w3-hide-large w3-hover-opacity open-download">
-                Download <i class="fa fa-android"></i> <i class="fa fa-apple"></i> <i class="fa fa-windows"></i>
+            <button class="w3-display-left w3-button w3-theme-gradient w3-hover-theme w3-margin-left w3-padding-large w3-round w3-ripple open-download w3-hide-medium w3-hide-large">
+                Download <svg class="w3-xlarge" fill="currentColor" width="1em" height="1em"><use href="./img/sprite.svg#chrome"></use></svg>
             </button>
-            <button class="w3-button w3-round w3-theme-gradient w3-display-right w3-margin-right w3-hide-small w3-hover-opacity">
-                Take Tour <i class="fa fa-angle-right"></i>
-            </button>
-            <button class="w3-button w3-block w3-theme-gradient w3-display-bottommiddle w3-hide-medium w3-hide-large w3-hover-opacity">
-                Take Tour <i class="fa fa-angle-right"></i>
+
+            <!-- Take Tour Buttons -->
+            <div class="w3-display-right w3-padding w3-hide-small">
+                <div class="w3-opacity-min w3-hover-opacity-off">
+                    <button class="w3-button w3-theme-gradient w3-hover-theme w3-padding-large w3-round w3-ripple">
+                        Take Tour <span class="material-symbols-outlined w3-xlarge">single_arrow</span>
+                    </button>
+                </div>
+            </div>
+            <div class="w3-display-right w3-padding w3-hide-small">
+                <div class="w3-opacity-min w3-hover-opacity-off">
+                    <!-- color -->
+                    <button class="w3-button w3-green w3-text-black w3-hover-green w3-padding-large w3-round w3-ripple">
+                        Take Tour <span class="material-symbols-outlined w3-xlarge">single_arrow</span>
+                    </button>
+                </div>
+            </div>
+            <div class="w3-display-right w3-padding w3-hide-small">
+                <div class="w3-opacity-min w3-hover-opacity-off">
+                    <!-- color -->
+                    <button class="w3-button w3-red w3-text-black w3-hover-red w3-padding-large w3-round w3-ripple">
+                        Take Tour <span class="material-symbols-outlined w3-xlarge">single_arrow</span>
+                    </button>
+                </div>
+            </div>
+            <button class="w3-display-bottommiddle w3-button w3-block w3-theme-gradient w3-hover-theme w3-padding-large w3-ripple w3-hide-medium w3-hide-large">
+                Take Tour <span class="material-symbols-outlined w3-xlarge">single_arrow</span>
             </button>
         </div>
 
         <!-- Container (App Section) -->
-        <div id="product" class="w3-content w3-container w3-padding-64">
-            <h1 class="w3-center w3-xxxlarge"><b>Product</b></h1>
+        <div id="product" class="w3-auto w3-container w3-padding-64">
+            <h1 class="w3-center w3-xxxlarge w3-bold">RemotoJob Filter</h1>
             <!-- The App Section -->
             <div class="w3-cell-row">
-                <div class="w3-container w3-mobile w3-cell">
-                    <h2 class="w3-xxlarge"><b>The App</b></h2>
+                <div class="w3-container w3-mobile w3-cell w3-cell-middle">
+                    <h2 class="w3-xxlarge w3-bold">The App</h2>
                     <!-- color -->
-                    <h3 class="w3-xlarge w3-text-green"><b>Why buy it?</b></h3>
-                    <p class="w3-justify"><span class="w3-large">Take photos like a pro.</span> You should buy this app because it combines smart design with thousands of customizable features, letting you shoot instantly with our fast and easy CLICK system. Enjoy ultimate creative freedom as you customize photos seamlessly on the go. Plus, get started risk-free with our super simple, completely free installment plan. Transform your mobile photography today effortlessly!</p>
-                    <!-- color -->
-                    <button class="w3-button w3-theme-gradient w3-padding-large w3-section w3-hide-small w3-hide-medium w3-hover-theme w3-ripple open-download">
-                        <i class="fa fa-download"></i> Download Application
+                    <h3 class="w3-xlarge w3-text-green w3-bold">Why get it?</h3>
+                    <p class="w3-justify"><span class="w3-large">Stop wasting hours scrolling</span> through irrelevant job postings. Filter for RemotoJob empowers remote professionals to instantly curate and sort listings by their exact expertise using an intuitive overlay. Eliminate clutter, focus only on roles that match your professional skillset, and accelerate your job search with seamless filtering designed to put your career growth first.</p>
+                    <button class="w3-button w3-theme-gradient w3-hover-theme w3-section w3-padding-large w3-ripple open-download w3-hide-small w3-hide-medium">
+                        <span class="material-symbols-outlined w3-large">cloud_download</span> Download Application
                     </button>
-                    <p>Available for
-                        <i class="fa fa-android w3-xlarge w3-text-green"></i>
-                        <i class="fa fa-apple w3-xlarge w3-text-dark-grey"></i>
-                        <i class="fa fa-windows w3-xlarge w3-text-blue"></i>
-                    </p>
+                    <p>Available for <svg class="w3-text-theme w3-xlarge" fill="currentColor" width="1em" height="1em"><use href="./img/sprite.svg#chrome"></use></svg></p>
                 </div>
                 <div class="w3-container w3-mobile w3-cell w3-cell-middle">
-                    <img src="https://www.w3schools.com/w3images/img_app.jpg" class="w3-image w3-hide-small w3-hide-medium" alt="App" width="335" height="471">
-                    <div class="w3-center w3-hide-large">
-                        <!-- color -->
-                        <button class="w3-button w3-block w3-theme-gradient w3-padding-large w3-hover-theme w3-ripple open-download">
-                            <i class="fa fa-download"></i> Download App...
+                    <img src="./img/product_value_proposition_1.webp" loading="lazy" class="w3-image w3-round-large w3-hide-small w3-hide-medium" alt="Application" width="896" height="1200">
+                    <div class="w3-hide-large">
+                        <img src="./img/product_value_proposition_1.webp" loading="lazy" class="w3-image w3-round-large" alt="Application" width="896" height="1200">
+                        <button class="w3-button w3-block w3-theme-gradient w3-hover-theme w3-margin-top w3-padding-large w3-ripple open-download">
+                            <span class="material-symbols-outlined w3-large">cloud_download</span> Download App...
                         </button>
-                        <img src="https://www.w3schools.com/w3images/img_app.jpg" class="w3-image w3-margin-top" alt="App" width="335" height="471">
                     </div>
                 </div>
             </div>
-            <!-- Clarity Section -->
+            <!-- Accuracy Section -->
             <div class="w3-cell-row w3-margin-top">
                 <div class="w3-container w3-mobile w3-cell w3-cell-middle">
-                    <img src="https://www.w3schools.com/w3images/app5.jpg" class="w3-image w3-round-large w3-hide-small" alt="App" width="335" height="471">
+                    <img src="./img/product_value_proposition_2.webp" loading="lazy" class="w3-image w3-round-large w3-hide-small" alt="Application" width="896" height="1200">
                 </div>
-                <div class="w3-container w3-mobile w3-cell">
-                    <h2 class="w3-xxlarge"><b>Clarity</b></h2>
+                <div class="w3-container w3-mobile w3-cell w3-cell-middle">
+                    <h2 class="w3-xxlarge w3-bold">Accuracy</h2>
                     <!-- color -->
-                    <h3 class="w3-xlarge w3-text-red"><b>Pixels, who?</b></h3>
-                    <p class="w3-justify"><span class="w3-large">A revolution in resolution.</span> Sharp and clear photos with the world's best photo engine. Experience unmatched depth, vibrant color accuracy, and zero distortion. Whether you are capturing breathtaking landscapes or intricate details in low light, our cutting-edge technology redefines visual perfection. Elevate every single pixel and unlock your true creative potential effortlessly today.</p>
+                    <h3 class="w3-xlarge w3-text-red w3-bold">Guesswork, who?</h3>
+                    <p class="w3-justify"><span class="w3-large">Connect with your ideal career opportunities faster</span>, streamline your daily workflow, and land your next remote role with unprecedented precision, absolute ease, and total confidence. Our dynamic interface adapts instantly to your preferences—sorting skills by frequency or alphabet, clearing filters on the fly, and refreshing live job feeds—ensuring you never miss a hidden gem in the remote job market.</p>
                 </div>
             </div>
             <!-- Features Section -->
             <div class="w3-center w3-margin-top">
-                <h2 class="w3-xxlarge w3-padding-16"><b>Features</b></h2>
-                <p class="w3-large">This app is just so crystal clear, lightning-fast, and universally connected.</p>
-                <div class="w3-row">
+                <h2 class="w3-xxlarge w3-bold">Features</h2>
+                <p><span class="w3-large">This app is just so precise, dynamic and agile.</span></p>
+                <div class="w3-row w3-padding-48">
                     <div class="w3-col s4 m3 l2">
-                        <i class="fa fa-camera w3-text-yellow w3-jumbo"></i>
-                        <p>Clarity</p>
+                        <span class="material-symbols-outlined w3-jumbo w3-text-black">my_location</span>
+                        <p>Precise</p>
                     </div>
                     <div class="w3-col s4 m3 l2">
-                        <i class="fa fa-bolt w3-text-orange w3-jumbo"></i>
+                        <span class="material-symbols-outlined w3-jumbo w3-text-amber">electric_bolt</span>
+                        <p>Dynamic</p>
+                    </div>
+                    <div class="w3-col s4 m3 l2">
+                        <span class="material-symbols-outlined w3-jumbo w3-text-blue">cached</span>
+                        <p>Agile</p>
+                    </div>
+                    <div class="w3-col s4 m3 l2">
+                        <span class="material-symbols-outlined w3-jumbo w3-text-green">encrypted</span>
+                        <p>Reliable</p>
+                    </div>
+                    <div class="w3-col s4 m3 l2">
+                        <span class="material-symbols-outlined w3-jumbo w3-text-light-blue">chess_pawn</span>
+                        <p>Strategic</p>
+                    </div>
+                    <div class="w3-col s4 m3 l2">
+                        <span class="material-symbols-outlined w3-jumbo w3-text-grey">tune</span>
+                        <p>Customizable</p>
+                    </div>
+                    <div class="w3-col s4 m3 l2">
+                        <span class="material-symbols-outlined w3-jumbo w3-text-light-green">airwave</span>
+                        <p>Smooth</p>
+                    </div>
+                    <div class="w3-col s4 m3 l2">
+                        <span class="material-symbols-outlined w3-jumbo w3-text-orange">emoji_objects</span>
+                        <p>Insightful</p>
+                    </div>
+                    <div class="w3-col s4 m3 l2">
+                        <span class="material-symbols-outlined w3-jumbo w3-text-red">target</span>
+                        <p>Accurate</p>
+                    </div>
+                    <div class="w3-col s4 m3 l2">
+                        <span class="material-symbols-outlined w3-jumbo w3-text-cyan">wand_stars</span>
+                        <p>Intuitive</p>
+                    </div>
+                    <div class="w3-col s4 m3 l2">
+                        <span class="material-symbols-outlined w3-jumbo w3-text-indigo">speed</span>
                         <p>Fast</p>
                     </div>
                     <div class="w3-col s4 m3 l2">
-                        <i class="fa fa-battery-full w3-text-green w3-jumbo"></i>
-                        <p>Power</p>
-                    </div>
-                    <div class="w3-col s4 m3 l2">
-                        <i class="fa fa-hdd-o w3-text-cyan w3-jumbo"></i>
-                        <p>Storage</p>
-                    </div>
-                    <div class="w3-col s4 m3 l2">
-                        <i class="fa fa-heart w3-text-red w3-jumbo"></i>
-                        <p>Loved</p>
-                    </div>
-                    <div class="w3-col s4 m3 l2">
-                        <i class="fa fa-cloud w3-text-light-blue w3-jumbo"></i>
-                        <p>Cloud</p>
-                    </div>
-                    <div class="w3-col s4 m3 l2">
-                        <i class="fa fa-globe w3-text-blue w3-jumbo"></i>
-                        <p>Global</p>
-                    </div>
-                    <div class="w3-col s4 m3 l2">
-                        <i class="fa fa-diamond w3-text-dark-grey w3-jumbo"></i>
-                        <p>Sharp</p>
-                    </div>
-                    <div class="w3-col s4 m3 l2">
-                        <i class="fa fa-user w3-text-amber w3-jumbo"></i>
+                        <span class="material-symbols-outlined w3-jumbo w3-text-dark-grey">lock</span>
                         <p>Safe</p>
-                    </div>
-                    <div class="w3-col s4 m3 l2">
-                        <i class="fa fa-wifi w3-text-grey w3-jumbo"></i>
-                        <p>Connected</p>
-                    </div>
-                    <div class="w3-col s4 m3 l2">
-                        <i class="fa fa-shield w3-text-lime w3-jumbo"></i>
-                        <p>Stabile</p>
-                    </div>
-                    <div class="w3-col s4 m3 l2">
-                        <i class="fa fa-image w3-text-pink w3-jumbo"></i>
-                        <p>FHD</p>
-                    </div>
-                </div>
-            </div>
-            <!-- Pricing Section -->
-            <div class="w3-center">
-                <h2 class="w3-xxlarge w3-padding-16"><b>Pricing</b></h2>
-                <p class="w3-large">Choose a pricing plan that fits your needs.</p>
-                <div class="w3-row-padding">
-                    <div class="w3-half w3-margin-bottom">
-                        <ul class="w3-ul w3-card w3-hover-shadow">
-                            <!-- color -->
-                            <li class="w3-theme-l3 w3-xlarge w3-padding-32">Basic</li>
-                            <li class="w3-padding-16"><b>250</b> Photos</li>
-                            <li class="w3-padding-16"><b>10</b> Features</li>
-                            <li class="w3-padding-16"><b>No</b> Ads</li>
-                            <li class="w3-padding-16"><b>Office hours</b> Support</li>
-                            <li class="w3-padding-16">
-                                <h3 class="w3-wide">$ 25</h3>
-                                <span class="w3-opacity">per year</span>
-                            </li>
-                            <!-- color -->
-                            <li class="w3-light-grey w3-padding-24">
-                                <!-- color -->
-                                <button class="w3-button w3-theme-gradient w3-padding-large w3-hover-theme w3-ripple open-download">
-                                    <i class="fa fa-download"></i> Download
-                                </button>
-                            </li>
-                        </ul>
-                    </div>
-                    <div class="w3-half w3-margin-bottom">
-                        <ul class="w3-ul w3-card w3-hover-shadow">
-                            <!-- color -->
-                            <li class="w3-theme-gradient w3-xlarge w3-padding-32">Premium</li>
-                            <li class="w3-padding-16"><b>1000</b> Photos</li>
-                            <li class="w3-padding-16"><b>50</b> Features</li>
-                            <li class="w3-padding-16"><b>No</b> Ads</li>
-                            <li class="w3-padding-16"><b>Endless</b> Support</li>
-                            <li class="w3-padding-16">
-                                <h3 class="w3-wide">$ 99</h3>
-                                <span class="w3-opacity">per year</span>
-                            </li>
-                            <!-- color -->
-                            <li class="w3-light-grey w3-padding-24">
-                                <!-- color -->
-                                <button class="w3-button w3-theme-gradient w3-padding-large w3-hover-theme w3-ripple open-download">
-                                    <i class="fa fa-download"></i> Download
-                                </button>
-                            </li>
-                        </ul>
                     </div>
                 </div>
             </div>
         </div>
 
         <!-- Second Parallax Image with Enterprise Logo -->
-        <div class="bg-img-2 w3-display-container w3-grayscale-min">
-            <!-- color -->
-            <div class="w3-display-left w3-text-white">
-                <div class="w3-hide-medium w3-hide-large">
-                    <p class="w3-xlarge w3-padding-small">Start something that matters</p>
-                    <p class="w3-small w3-padding-small">
-                        <!-- color -->
-                        <a href="#enterprise" class="w3-button w3-theme-gradient w3-padding-large w3-hover-opacity">Learn more and start today</a>
-                    </p>
-                </div>
-                <div class="w3-hide-small w3-hide-large">
-                    <p class="w3-xxlarge w3-padding">Start something that matters</p>
-                    <p class="w3-large w3-padding">Stop wasting valuable time with projects that just isn't you.</p>
-                    <p class="w3-medium w3-padding">
-                        <!-- color -->
-                        <a href="#enterprise" class="w3-button w3-theme-gradient w3-padding-large w3-hover-opacity">Learn more and start today</a>
-                    </p>
-                </div>
-                <div class="w3-hide-small w3-hide-medium">
-                    <p class="w3-jumbo w3-padding-large">Start something that matters</p>
-                    <p class="w3-xxlarge w3-padding-large">Stop wasting valuable time with projects that just isn't you.</p>
-                    <p class="w3-xlarge w3-padding-large">
-                        <!-- color -->
-                        <a href="#enterprise" class="w3-button w3-theme-gradient w3-padding-large w3-hover-opacity">Learn more and start today</a>
-                    </p>
-                </div>
+        <!-- color -->
+        <div id="enterpriseHero" class="w3-display-container w3-text-white">
+            <div class="w3-display-left">
+                <p>Build Without Limits. Scale Without Compromise.</p>
+                <p class="w3-hide-small">Empower your enterprise with high-performance architecture, military-grade security, and seamless API integrations.<span class="w3-hide-medium"> Engineered by expert full-stack teams to deliver lightning-fast speeds, absolute reliability, and zero technical debt.</span></p>
+                <p>
+                    <a href="#enterprise" class="w3-button w3-theme-gradient w3-hover-theme w3-padding-large w3-round w3-ripple">Get Started Today</a>
+                    <a href="#products" class="w3-button w3-theme-gradient w3-hover-theme w3-padding-large w3-round w3-ripple">Explore Our Technology</a>
+                </p>
             </div>
-            <!-- color -->
-            <div class="w3-display-bottomleft w3-xlarge w3-padding-large w3-text-white">
-                <i class="fa fa-facebook-official w3-opacity w3-hover-opacity-off"></i>
-                <i class="fa fa-instagram w3-opacity w3-hover-opacity-off"></i>
-                <i class="fa fa-snapchat w3-opacity w3-hover-opacity-off"></i>
-                <i class="fa fa-pinterest-p w3-opacity w3-hover-opacity-off"></i>
-                <i class="fa fa-twitter w3-opacity w3-hover-opacity-off"></i>
-                <i class="fa fa-linkedin w3-opacity w3-hover-opacity-off"></i>
+            <div class="w3-display-bottomleft w3-xxlarge w3-padding-large">
+                <svg class="w3-opacity-min w3-hover-opacity-off" fill="currentColor" width="1em" height="1em"><use href="./img/sprite.svg#facebook"></use></svg>
+                <svg class="w3-opacity-min w3-hover-opacity-off" fill="currentColor" width="1em" height="1em"><use href="./img/sprite.svg#instagram"></use></svg>
+                <svg class="w3-opacity-min w3-hover-opacity-off" fill="currentColor" width="1em" height="1em"><use href="./img/sprite.svg#snapchat"></use></svg>
+                <svg class="w3-opacity-min w3-hover-opacity-off" fill="currentColor" width="1em" height="1em"><use href="./img/sprite.svg#pinterest"></use></svg>
+                <svg class="w3-opacity-min w3-hover-opacity-off" fill="currentColor" width="1em" height="1em"><use href="./img/sprite.svg#twitter"></use></svg>
+                <svg class="w3-opacity-min w3-hover-opacity-off" fill="currentColor" width="1em" height="1em"><use href="./img/sprite.svg#linkedin"></use></svg>
             </div>
         </div>
 
         <!-- Container (Enterprise Section) -->
-        <div id="enterprise" class="w3-content w3-container w3-padding-64">
+        <div id="enterprise" class="w3-auto w3-container w3-padding-64">
             <!-- About Section -->
-            <h3 class="w3-center"><b>ABOUT THE ENTERPRISE</b></h3>
-            <p class="w3-center w3-large">Key features of our enterprise</p>
+            <h2 class="w3-center w3-xxxlarge w3-wide w3-bold">e<span class="w3-text-theme">xp</span>erta</h2>
+            <p class="w3-center w3-large">Your requirement, in development.</p>
+            <br>
+            <br>
+            <h3 class="w3-center w3-bold">About The Enterprise</h3>
+            <p class="w3-center w3-large">Key features of our enterprise.</p>
             <div class="w3-center w3-row-padding w3-padding-64">
                 <div class="w3-quarter">
-                    <!-- color -->
-                    <i class="fa fa-rocket w3-text-light-blue w3-jumbo w3-margin-bottom"></i>
-                    <p class="w3-large">Scalability & Performance</p>
+                    <span class="material-symbols-outlined w3-jumbo w3-text-theme-light">rocket_launch</span>
+                    <p class="w3-large w3-bold">Scalability & Performance</p>
                     <p>Scale effortlessly without limits. Our high-performance architecture guarantees lightning-fast speeds and rock-solid stability even during massive traffic spikes.</p>
                 </div>
                 <div class="w3-quarter">
-                    <!-- color -->
-                    <i class="fa fa-shield w3-text-light-blue w3-jumbo w3-margin-bottom"></i>
-                    <p class="w3-large">Security & Compliance</p>
+                    <span class="material-symbols-outlined w3-jumbo w3-text-theme-light">security</span>
+                    <p class="w3-large w3-bold">Security & Compliance</p>
                     <p>Protect your critical data with advanced military-grade encryption, strict global compliance standards, and automated threat defenses you can trust.</p>
                 </div>
                 <div class="w3-quarter">
-                    <!-- color -->
-                    <i class="fa fa-desktop w3-text-light-blue w3-jumbo w3-margin-bottom"></i>
-                    <p class="w3-large">UX/UI Excellence</p>
+                    <span class="material-symbols-outlined w3-jumbo w3-text-theme-light">auto_awesome_mosaic</span>
+                    <p class="w3-large w3-bold">UX/UI Excellence</p>
                     <p>Delight users with an intuitive, beautifully crafted interface designed to eliminate friction and maximize productivity from day one.</p>
                 </div>
                 <div class="w3-quarter">
-                    <!-- color -->
-                    <i class="fa fa-connectdevelop w3-text-light-blue w3-jumbo w3-margin-bottom"></i>
-                    <p class="w3-large">Integrations & API-First</p>
+                    <span class="material-symbols-outlined w3-jumbo w3-text-theme-light">webhook</span>
+                    <p class="w3-large w3-bold">Integrations & API-First</p>
                     <p>Connect your entire digital ecosystem instantly using our powerful, open APIs to seamlessly automate daily workflows across apps.</p>
                 </div>
             </div>
-            <!-- Promo Section - "We know design" -->
+            <!-- Promo Section - "We know architecture" -->
             <div class="w3-container">
-                <!-- color -->
-                <div class="w3-cell-row w3-padding-64 w3-light-grey">
-                    <div class="w3-container w3-mobile w3-cell">
+                <div class="w3-cell-row w3-theme-light w3-padding-64">
+                    <div class="w3-container w3-mobile w3-cell w3-cell-middle">
                         <h3>We know architecture.</h3>
                         <p>Experience low latency and massive throughput with our high performance architecture. Engineered for extreme workloads, it guarantees seamless scalability, blazing execution, and absolute reliability across your critical enterprise software applications.</p>
-                        <!-- color -->
-                        <p><a href="#products" class="w3-button w3-theme-gradient w3-hover-theme w3-ripple"><i class="fa fa-puzzle-piece"></i> View Our Products</a></p>
+                        <p>
+                            <a href="#products" class="w3-button w3-theme-gradient w3-hover-theme w3-padding-large w3-ripple">
+                                <span class="material-symbols-outlined w3-large">extension</span> View Our Products
+                            </a>
+                        </p>
                     </div>
                     <div class="w3-container w3-mobile w3-cell w3-cell-middle">
-                        <img src="https://www.w3schools.com/w3images/phone_buildings.jpg" class="w3-image w3-round-large" alt="Buildings" width="700" height="394">
+                        <img src="./img/enterprise_blurb_h1.webp" loading="lazy" class="w3-image w3-round-large" alt="High-Performance Enterprise Architecture" width="1200" height="896">
                     </div>
                 </div>
             </div>
             <br>
             <br>
             <!-- Team Section -->
-            <h3 class="w3-center"><b>THE TEAM</b></h3>
-            <p class="w3-center w3-large">The ones who runs this company</p>
+            <h3 class="w3-center w3-bold">The Team</h3>
+            <p class="w3-center w3-large">The ones who runs this company.</p>
             <div class="w3-row-padding w3-padding-64">
                 <div class="w3-col s12 m6 l3 w3-margin-bottom">
                     <div class="w3-card">
-                        <img src="https://www.w3schools.com/w3images/team2.jpg" class="w3-opacity-min" alt="John">
+                        <img src="./img/enterprise_team_ceo.webp" loading="lazy" class="w3-image w3-opacity-min" alt="Chris" width="1200" height="896">
                         <div class="w3-container">
-                            <h3>John Doe</h3>
+                            <h3>Christian Pichucho</h3>
                             <p class="w3-opacity">CEO & Founder</p>
                             <p>Leads corporate vision, strategic partnerships, funding, and overall business growth.</p>
-                            <!-- color -->
-                            <p><button class="w3-button w3-block w3-theme-gradient w3-hover-theme w3-ripple"><i class="fa fa-envelope"></i> Contact</button></p>
+                            <p>
+                                <button class="w3-button w3-block w3-theme-gradient w3-hover-theme w3-padding-large w3-ripple">
+                                    <span class="material-symbols-outlined w3-large">mail</span> Contact
+                                </button>
+                            </p>
                         </div>
                     </div>
                 </div>
                 <div class="w3-col s12 m6 l3 w3-margin-bottom">
                     <div class="w3-card">
-                        <img src="https://www.w3schools.com/w3images/team1.jpg" class="w3-opacity-min" alt="Jane">
+                        <img src="./img/enterprise_team_cto.webp" loading="lazy" class="w3-image w3-opacity-min" alt="Alan" width="1200" height="896">
                         <div class="w3-container">
-                            <h3>Anja Doe</h3>
-                            <p class="w3-opacity">CTO & Founder</p>
-                            <p>Drives scalable technical strategy, robust architectural innovation, and R&D excellence.</p>
-                            <!-- color -->
-                            <p><button class="w3-button w3-block w3-theme-gradient w3-hover-theme w3-ripple"><i class="fa fa-envelope"></i> Contact</button></p>
+                            <h3>Alan Mathison Turing</h3>
+                            <p class="w3-opacity">CTO</p>
+                            <p>Drives scalable technical strategy, robust architectural innovation, and R&D excellence.&nbsp;&nbsp;</p><!-- non-breaking space -->
+                            <p>
+                                <button class="w3-button w3-block w3-theme-gradient w3-hover-theme w3-padding-large w3-ripple">
+                                    <span class="material-symbols-outlined w3-large">mail</span> Contact
+                                </button>
+                            </p>
                         </div>
                     </div>
                 </div>
                 <div class="w3-col s12 m6 l3 w3-margin-bottom">
                     <div class="w3-card">
-                        <img src="https://www.w3schools.com/w3images/team3.jpg" class="w3-opacity-min" alt="Mike">
+                        <img src="./img/enterprise_team_cpo.webp" loading="lazy" class="w3-image w3-opacity-min" alt="Grace" width="1200" height="896">
                         <div class="w3-container">
-                            <h3>Mike Ross</h3>
+                            <h3>Grace Murray Hopper</h3>
                             <p class="w3-opacity">CPO</p>
                             <p>Owns product roadmap, user experience requirement, market fit, and user value delivery.</p>
-                            <!-- color -->
-                            <p><button class="w3-button w3-block w3-theme-gradient w3-hover-theme w3-ripple"><i class="fa fa-envelope"></i> Contact</button></p>
+                            <p>
+                                <button class="w3-button w3-block w3-theme-gradient w3-hover-theme w3-padding-large w3-ripple">
+                                    <span class="material-symbols-outlined w3-large">mail</span> Contact
+                                </button></p>
                         </div>
                     </div>
                 </div>
                 <div class="w3-col s12 m6 l3 w3-margin-bottom">
                     <div class="w3-card">
-                        <img src="https://www.w3schools.com/w3images/team4.jpg" class="w3-opacity-min" alt="Dan">
+                        <img src="./img/enterprise_team_em.webp" loading="lazy" class="w3-image w3-opacity-min" alt="Margaret" width="1200" height="896">
                         <div class="w3-container">
-                            <h3>Dan Star</h3>
+                            <h3>Margaret Elaine Hamilton</h3>
                             <p class="w3-opacity">Engineering Manager</p>
                             <p>Manages development teams, team culture, delivery pipelines, and technical execution.</p>
-                            <!-- color -->
-                            <p><button class="w3-button w3-block w3-theme-gradient w3-hover-theme w3-ripple"><i class="fa fa-envelope"></i> Contact</button></p>
+                            <p>
+                                <button class="w3-button w3-block w3-theme-gradient w3-hover-theme w3-padding-large w3-ripple">
+                                    <span class="material-symbols-outlined w3-large">mail</span> Contact
+                                </button>
+                            </p>
                         </div>
                     </div>
                 </div>
             </div>
             <!-- Skills Section -->
             <div class="w3-container">
-                <div class="w3-cell-row w3-padding-64 w3-light-grey">
+                <div class="w3-cell-row w3-theme-light w3-padding-64">
                     <div class="w3-container w3-mobile w3-cell w3-cell-middle">
-                        <h3>Our Skills.</h3>
+                        <h3>Our skills.</h3>
                         <p>Engineered for peak performance, our team designs robust architectures, writes clean scalable code, executes automated testing, and automates continuous deployment pipelines.</p>
                         <p>This expertise guarantees rock-solid reliability, prevents regressions, and accelerates secure feature delivery across global cloud environments.</p>
                         <p>Using modern frameworks and rigorous principles, our full-stack engineers deliver robust solutions without technical debt.</p>
                     </div>
-                    <div class="w3-container w3-mobile w3-cell">
+                    <div class="w3-container w3-mobile w3-cell w3-cell-middle">
                         <div>
-                            <p class="w3-wide"><i class="fa fa-sitemap w3-margin-right"></i>System Architecture & Scalability</p>
-                            <div class="w3-grey">
+                            <p class="w3-wide">
+                                <span class="material-symbols-outlined w3-xlarge">hub</span> System Architecture & Scalability
+                            </p>
+                            <div class="w3-theme-l4">
                                 <div class="w3-container w3-theme-gradient w3-center style-width-99">99%</div>
                             </div>
                         </div>
                         <div>
-                            <p class="w3-wide"><i class="fa fa-file-code-o w3-margin-right"></i>Full-Stack Development & Clean Code</p>
-                            <div class="w3-grey">
+                            <p class="w3-wide">
+                                <span class="material-symbols-outlined w3-xlarge">code_xml</span> Full-Stack Development & Clean Code
+                            </p>
+                            <div class="w3-theme-l4">
                                 <div class="w3-container w3-theme-gradient w3-center style-width-95">95%</div>
                             </div>
                         </div>
                         <div>
-                            <p class="w3-wide"><i class="fa fa-check-square-o w3-margin-right"></i>Cybersecurity & Data Management</p>
-                            <div class="w3-grey">
+                            <p class="w3-wide">
+                                <span class="material-symbols-outlined w3-xlarge">select_check_box</span> Cybersecurity & Data Management
+                            </p>
+                            <div class="w3-theme-l4">
                                 <div class="w3-container w3-theme-gradient w3-center style-width-90">90%</div>
                             </div>
                         </div>
                         <div>
-                            <p class="w3-wide"><i class="fa fa-cogs w3-margin-right"></i>Automation & DevOps</p>
-                            <div class="w3-grey">
+                            <p class="w3-wide">
+                                <span class="material-symbols-outlined w3-xlarge">manufacturing</span> Automation & DevOps
+                            </p>
+                            <div class="w3-theme-l4">
                                 <div class="w3-container w3-theme-gradient w3-center style-width-85">85%</div>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
-            <br>
-            <br>
-            <!-- Pricing Section -->
-            <h3 class="w3-center"><b>PRICING</b></h3>
-            <p class="w3-center w3-large">Choose a pricing plan that fits your needs.</p>
-            <div class="w3-center w3-row-padding w3-padding-64">
-                <div class="w3-third w3-margin-bottom">
-                    <ul class="w3-ul w3-card w3-hover-shadow">
-                        <!-- color -->
-                        <li class="w3-theme-l3 w3-xlarge w3-padding-32">Basic</li>
-                        <li class="w3-padding-16"><b>10GB</b> Storage</li>
-                        <li class="w3-padding-16"><b>10</b> Emails</li>
-                        <li class="w3-padding-16"><b>10</b> Domains</li>
-                        <li class="w3-padding-16"><b>Endless</b> Support</li>
-                        <li class="w3-padding-16">
-                            <h3 class="w3-wide">$ 10</h3>
-                            <span class="w3-opacity">per month</span>
-                        </li>
-                        <!-- color -->
-                        <li class="w3-light-grey w3-padding-24">
-                            <!-- color -->
-                            <button class="w3-button w3-theme-gradient w3-padding-large w3-hover-theme w3-ripple">Sign Up</button>
-                        </li>
-                    </ul>
-                </div>
-                <div class="w3-third w3-margin-bottom">
-                    <ul class="w3-ul w3-card w3-hover-shadow">
-                        <!-- color -->
-                        <li class="w3-theme-l3 w3-xlarge w3-padding-32">Pro</li>
-                        <li class="w3-padding-16"><b>25GB</b> Storage</li>
-                        <li class="w3-padding-16"><b>25</b> Emails</li>
-                        <li class="w3-padding-16"><b>25</b> Domains</li>
-                        <li class="w3-padding-16"><b>Endless</b> Support</li>
-                        <li class="w3-padding-16">
-                            <h3 class="w3-wide">$ 25</h3>
-                            <span class="w3-opacity">per month</span>
-                        </li>
-                        <!-- color -->
-                        <li class="w3-light-grey w3-padding-24">
-                            <!-- color -->
-                            <button class="w3-button w3-theme-gradient w3-padding-large w3-hover-theme w3-ripple">Sign Up</button>
-                        </li>
-                    </ul>
-                </div>
-                <div class="w3-third w3-margin-bottom">
-                    <ul class="w3-ul w3-card w3-hover-shadow">
-                        <!-- color -->
-                        <li class="w3-theme-l3 w3-xlarge w3-padding-32">Premium</li>
-                        <li class="w3-padding-16"><b>50GB</b> Storage</li>
-                        <li class="w3-padding-16"><b>50</b> Emails</li>
-                        <li class="w3-padding-16"><b>50</b> Domains</li>
-                        <li class="w3-padding-16"><b>Endless</b> Support</li>
-                        <li class="w3-padding-16">
-                            <h3 class="w3-wide">$ 50</h3>
-                            <span class="w3-opacity">per month</span>
-                        </li>
-                        <!-- color -->
-                        <li class="w3-light-grey w3-padding-24">
-                            <!-- color -->
-                            <button class="w3-button w3-theme-gradient w3-padding-large w3-hover-theme w3-ripple">Sign Up</button>
-                        </li>
-                    </ul>
-                </div>
-            </div>
         </div>
 
         <!-- Third Parallax Image with Logo Text -->
-        <div class="bg-img-3 w3-display-container w3-opacity-min">
+        <div id="productsHero" class="w3-display-container">
             <div class="w3-display-middle">
                 <!-- color -->
-                <span class="w3-padding-large w3-xlarge w3-theme-gradient w3-wide w3-animate-opacity">MY <span class="w3-hide-small">WEBSITE</span> LOGO</span>
+                <span class="w3-jumbo w3-white w3-wide w3-bold w3-padding-large w3-animate-opacity">e<span class="w3-text-theme">xp</span>erta</span>
             </div>
         </div>
 
         <!-- Container (Products Section) -->
-        <div id="products" class="w3-content w3-container w3-padding-64">
-            <h3 class="w3-center">Our Products</h3>
-            <p class="w3-center"><em>Here are a few examples of what we've done for people.</em><br>Click on the images to make them bigger</p>
+        <div id="products" class="w3-auto w3-container w3-padding-64">
+            <h3 class="w3-center w3-text-black">Our Products</h3>
+            <p class="w3-center"><em>Here are a few examples of what we've done for people.</em><br>Click on the images to make them bigger.</p>
             <br>
 
             <!-- Products portfolio -->
             <div class="w3-container">
-                <div class="w3-container w3-card w3-center w3-light-grey w3-padding-64">
-                    <h4 class="w3-center">Band Template</h4>
-                    <div class="w3-content">
-                        <img src="https://www.w3schools.com/w3css/img_temp_band.jpg" class="w3-image w3-hover-opacity" alt="Band Template" width="800" height="342">
-                        <div class="w3-row-padding">
-                            <div class="w3-col m6 w3-margin-top">
-                                <a href="https://www.w3schools.com/w3css/tryw3css_templates_band.htm" target="_blank" class="w3-button w3-block w3-theme-gradient w3-hover-theme w3-padding-large w3-ripple">
-                                    <i class="fa fa-eye"></i> View Demo
-                                </a>
-                            </div>
-                            <div class="w3-col m6 w3-margin-top">
-                                <a href="https://www.w3schools.com/w3css/tryit.asp?filename=tryweb_band_full" target="_blank" class="w3-button w3-block w3-theme-gradient w3-hover-theme w3-padding-large w3-ripple">
-                                    <i class="fa fa-code"></i> Try it Yourself
-                                </a>
-                            </div>
+                <div class="w3-container w3-card w3-center w3-theme-light w3-padding-64">
+                    <h3 class="w3-center">RemotoJob Filter (Chrome Extension) v1.0</h3>
+                    <div class="w3-container">
+                        <img src="./img/products_remoto_job_filter.webp" loading="lazy" class="w3-image w3-round-large w3-opacity-min" alt="Responsive Mockup of the RemotoJob Filter (Chrome Extension) v1.0" width="1376" height="768">
+                    </div>
+                    <div class="w3-row-padding">
+                        <div class="w3-col m6 w3-margin-top">
+                            <a href="https://www.w3schools.com/w3css/tryw3css_templates_band.htm" target="_blank" class="w3-button w3-block w3-theme-gradient w3-hover-theme w3-padding-large w3-ripple">
+                                <span class="material-symbols-outlined w3-large">visibility</span> View Demo
+                            </a>
+                        </div>
+                        <div class="w3-col m6 w3-margin-top">
+                            <a href="https://www.w3schools.com/w3css/tryit.asp?filename=tryweb_band_full" target="_blank" class="w3-button w3-block w3-theme-gradient w3-hover-theme w3-padding-large w3-ripple">
+                                <span class="material-symbols-outlined w3-large">code_blocks</span> Try it Yourself
+                            </a>
                         </div>
                     </div>
                 </div>
             </div>
             <br>
             <div class="w3-container">
-                <div class="w3-container w3-card w3-center w3-light-grey w3-padding-64">
-                    <h4 class="w3-center">Blog Template</h4>
-                    <div class="w3-content">
-                        <img src="https://www.w3schools.com/w3css/img_temp_blog.jpg" class="w3-image w3-hover-opacity" alt="Blog Template" width="800" height="342">
-                        <div class="w3-row-padding">
-                            <div class="w3-col m6 w3-margin-top">
-                                <a href="https://www.w3schools.com/w3css/tryw3css_templates_blog.htm" target="_blank" class="w3-button w3-block w3-theme-gradient w3-hover-theme w3-padding-large w3-ripple">
-                                    <i class="fa fa-eye"></i> View Demo
-                                </a>
-                            </div>
-                            <div class="w3-col m6 w3-margin-top">
-                                <a href="https://www.w3schools.com/w3css/tryit.asp?filename=tryw3css_templates_blog" target="_blank" class="w3-button w3-block w3-theme-gradient w3-hover-theme w3-padding-large w3-ripple">
-                                    <i class="fa fa-code"></i> Try it Yourself
-                                </a>
-                            </div>
+                <div class="w3-container w3-card w3-center w3-theme-light w3-padding-64">
+                    <h3 class="w3-center">Live Sports Streaming (Webapp) v1.0</h3>
+                    <div class="w3-container">
+                        <img src="./img/products_live_sports_streaming.webp" loading="lazy" class="w3-image w3-round-large w3-opacity-min" alt="Responsive Mockup of the Live Sports Streaming (Webapp) v1.0" width="1376" height="768">
+                    </div>
+                    <div class="w3-row-padding">
+                        <div class="w3-col m6 w3-margin-top">
+                            <a href="https://www.w3schools.com/w3css/tryw3css_templates_blog.htm" target="_blank" class="w3-button w3-block w3-theme-gradient w3-hover-theme w3-padding-large w3-ripple">
+                                <span class="material-symbols-outlined w3-large">visibility</span> View Demo
+                            </a>
+                        </div>
+                        <div class="w3-col m6 w3-margin-top">
+                            <a href="https://www.w3schools.com/w3css/tryit.asp?filename=tryw3css_templates_blog" target="_blank" class="w3-button w3-block w3-theme-gradient w3-hover-theme w3-padding-large w3-ripple">
+                                <span class="material-symbols-outlined w3-large">code_blocks</span> Try it Yourself
+                            </a>
                         </div>
                     </div>
                 </div>
             </div>
             <br>
 
-            <!-- Photo grid -->
-            <div class="w3-row w3-container">
-                <div class="w3-col s12 m4 l3 w3-opacity-min w3-hover-opacity-off">
-                    <img src="https://www.w3schools.com/w3images/natureboy.jpg" alt="A boy surrounded by beautiful nature">
+            <!-- Image Grid 1 -->
+            <div class="w3-row w3-container w3-padding-top-48">
+                <div class="w3-col s12 m4 l3 w3-opacity-min w3-hover-opacity-off w3-hide">
+                    <img src="./img/product_unique_value_proposition.webp" loading="lazy" class="w3-image" alt="Unique Value Proposition Image (neumorphism) of the RemotoJob Filter (Chrome Extension) v1.0" width="896" height="1200">
                 </div>
-                <div class="w3-col s12 m4 l3 w3-opacity-min w3-hover-opacity-off">
-                    <img src="https://www.w3schools.com/w3images/girl_mountain.jpg" alt="What a beautiful scenery this sunset">
+                <div class="w3-col s12 m4 l3 w3-opacity-min w3-hover-opacity-off w3-hide">
+                    <img src="./img/product_value_proposition_1.webp" loading="lazy" class="w3-image" alt="Value Proposition 1 Image (isolated floating elements) of the RemotoJob Filter (Chrome Extension) v1.0" width="896" height="1200">
                 </div>
-                <div class="w3-col s12 m4 l3 w3-opacity-min w3-hover-opacity-off">
-                    <img src="https://www.w3schools.com/w3images/girl.jpg" alt="The Beach. Me. Alone. Beautiful">
+                <div class="w3-col s12 m4 l3 w3-opacity-min w3-hover-opacity-off w3-hide">
+                    <img src="./img/product_value_proposition_2.webp" loading="lazy" class="w3-image" alt="Value Proposition 2 Image (isolated floating elements) of the RemotoJob Filter (Chrome Extension) v1.0" width="896" height="1200">
                 </div>
-                <div class="w3-col s12 m4 l3 w3-opacity-min w3-hover-opacity-off">
-                    <img src="https://www.w3schools.com/w3images/boy.jpg" alt="Quiet day at the beach. Cold, but beautiful">
+                <div class="w3-col s12 m4 l3 w3-opacity-min w3-hover-opacity-off w3-hide">
+                    <img src="./img/enterprise_blurb_v.webp" loading="lazy" class="w3-image" alt="Blurb image: High-Performance Enterprise Architecture" width="896" height="1200">
                 </div>
-                <div class="w3-col s12 m4 l3 w3-opacity-min w3-hover-opacity-off">
-                    <img src="https://www.w3schools.com/w3images/man_bench.jpg" alt="Waiting for the bus in the desert">
+                <div class="w3-col s12 m4 l3 w3-opacity-min w3-hover-opacity-off w3-hide">
+                    <img src="./img/product_value_proposition_floating_elements_1.webp" loading="lazy" class="w3-image" alt="Value Proposition 1 Image (floating elements) of the RemotoJob Filter (Chrome Extension) v1.0" width="896" height="1200">
                 </div>
-                <div class="w3-col s12 m4 l3 w3-opacity-min w3-hover-opacity-off">
-                    <img src="https://www.w3schools.com/w3images/girl_train.jpg" alt="A girl, and a train passing">
+                <div class="w3-col s12 m4 l3 w3-opacity-min w3-hover-opacity-off w3-hide">
+                    <img src="./img/product_value_proposition_floating_elements_2.webp" loading="lazy" class="w3-image" alt="Value Proposition 2 Image (floating elements) of the RemotoJob Filter (Chrome Extension) v1.0" width="896" height="1200">
                 </div>
-                <div class="w3-col s12 m4 l3 w3-opacity-min w3-hover-opacity-off">
-                    <img src="https://www.w3schools.com/w3images/closegirl.jpg" alt="What a beautiful day!">
+                <div class="w3-col s12 m4 l3 w3-opacity-min w3-hover-opacity-off w3-hide">
+                    <img src="./img/product_value_proposition_floating_screen_1.webp" loading="lazy" class="w3-image" alt="Value Proposition 1 Image (floating screen) of the RemotoJob Filter (Chrome Extension) v1.0" width="896" height="1200">
                 </div>
-                <div class="w3-col s12 m4 l3 w3-opacity-min w3-hover-opacity-off">
-                    <img src="https://www.w3schools.com/w3images/natureboy.jpg" alt="Nature again.. At its finest!">
+                <div class="w3-col s12 m4 l3 w3-opacity-min w3-hover-opacity-off w3-hide">
+                    <img src="./img/product_value_proposition_floating_screen_2.webp" loading="lazy" class="w3-image" alt="Value Proposition 2 Image (floating screen) of the RemotoJob Filter (Chrome Extension) v1.0" width="896" height="1200">
                 </div>
-                <div class="w3-col s12 m4 l3 w3-opacity-min w3-hover-opacity-off">
-                    <img src="https://www.w3schools.com/w3images/girl_mountain.jpg" alt="What a beautiful scenery this sunset">
+                <div class="w3-col s12 m4 l3 w3-opacity-min w3-hover-opacity-off w3-hide">
+                    <img src="./img/product_value_proposition_glass_panel_1.webp" loading="lazy" class="w3-image" alt="Value Proposition 1 Image (glass panel) of the RemotoJob Filter (Chrome Extension) v1.0" width="896" height="1200">
                 </div>
-                <div class="w3-col s12 m4 l3 w3-opacity-min w3-hover-opacity-off">
-                    <img src="https://www.w3schools.com/w3images/girl.jpg" alt="Canoeing again">
+                <div class="w3-col s12 m4 l3 w3-opacity-min w3-hover-opacity-off w3-hide">
+                    <img src="./img/product_value_proposition_glass_panel_2.webp" loading="lazy" class="w3-image" alt="Value Proposition 2 Image (glass panel) of the RemotoJob Filter (Chrome Extension) v1.0" width="896" height="1200">
                 </div>
-                <div class="w3-col s12 m4 l3 w3-opacity-min w3-hover-opacity-off">
-                    <img src="https://www.w3schools.com/w3images/boy.jpg" alt="Quiet day at the beach. Cold, but beautiful">
+                <div class="w3-col s12 m4 l3 w3-opacity-min w3-hover-opacity-off w3-hide">
+                    <img src="./img/product_value_proposition_isometric_view_1.webp" loading="lazy" class="w3-image" alt="Value Proposition 1 Image (isometric view) of the RemotoJob Filter (Chrome Extension) v1.0" width="896" height="1200">
                 </div>
-                <div class="w3-col s12 m4 l3 w3-opacity-min w3-hover-opacity-off">
-                    <img src="https://www.w3schools.com/w3images/man_bench.jpg" alt="Waiting for the bus in the desert">
-                </div>
-            </div>
-            <!-- Pagination -->
-            <div class="w3-center w3-padding-32">
-                <div class="w3-bar">
-                    <!-- color -->
-                    <a href="#" class="w3-bar-item w3-button w3-hover-light-blue w3-ripple">«</a>
-                    <a href="#" class="w3-bar-item w3-button w3-theme-gradient w3-hover-light-blue w3-ripple">1</a>
-                    <a href="#" class="w3-bar-item w3-button w3-hover-light-blue w3-ripple">2</a>
-                    <a href="#" class="w3-bar-item w3-button w3-hover-light-blue w3-ripple">3</a>
-                    <a href="#" class="w3-bar-item w3-button w3-hover-light-blue w3-ripple">»</a>
+                <div class="w3-col s12 m4 l3 w3-opacity-min w3-hover-opacity-off w3-hide">
+                    <img src="./img/product_value_proposition_isometric_view_2.webp" loading="lazy" class="w3-image" alt="Value Proposition 2 Image (isometric view) of the RemotoJob Filter (Chrome Extension) v1.0" width="896" height="1200">
                 </div>
             </div>
-
-            <!-- Responsive Grid. Four columns on tablets, laptops and desktops. Will stack on mobile devices/small screens (100% width) -->
-            <div class="w3-row-padding w3-center">
-                <div class="w3-col s12 m6 l3 w3-margin-bottom w3-hover-opacity">
-                    <img src="https://www.w3schools.com/w3images/p1.jpg" alt="The mist over the mountains">
-                </div>
-                <div class="w3-col s12 m6 l3 w3-margin-bottom w3-hover-opacity">
-                    <img src="https://www.w3schools.com/w3images/p2.jpg" alt="Coffee beans">
-                </div>
-                <div class="w3-col s12 m6 l3 w3-margin-bottom w3-hover-opacity">
-                    <img src="https://www.w3schools.com/w3images/p3.jpg" alt="Bear closeup">
-                </div>
-                <div class="w3-col s12 m6 l3 w3-margin-bottom w3-hover-opacity">
-                    <img src="https://www.w3schools.com/w3images/p4.jpg" alt="Quiet ocean">
-                </div>
-                <div class="w3-col s12 m6 l3 w3-margin-bottom w3-hover-opacity">
-                    <img src="https://www.w3schools.com/w3images/p5.jpg" alt="The mist">
-                </div>
-                <div class="w3-col s12 m6 l3 w3-margin-bottom w3-hover-opacity">
-                    <img src="https://www.w3schools.com/w3images/p6.jpg" alt="My beloved typewriter">
-                </div>
-                <div class="w3-col s12 m6 l3 w3-margin-bottom w3-hover-opacity">
-                    <img src="https://www.w3schools.com/w3images/p7.jpg" alt="Empty ghost train">
-                </div>
-                <div class="w3-col s12 m6 l3 w3-margin-bottom w3-hover-opacity">
-                    <img src="https://www.w3schools.com/w3images/p8.jpg" alt="Sailing">
-                </div>
-            </div>
-            <div class="w3-center">
-                <!-- color -->
-                <button class="w3-button w3-theme-gradient w3-padding-large w3-margin-top w3-hover-theme w3-ripple">
-                    <i class="fa fa-cloud-download"></i> Load more
+            <div class="w3-center w3-padding-top-32">
+                <button id="btnLoad" class="w3-button w3-theme-gradient w3-hover-theme w3-padding-large w3-ripple">
+                    <span class="material-symbols-outlined w3-large">download_for_offline</span> Load more
                 </button>
             </div>
+            <br>
+
+            <!-- Photo Grid 2 -->
+            <div class="w3-row-padding w3-center w3-padding-top-32">
+                <div class="w3-col s12 m6 l3 w3-margin-top w3-hover-opacity">
+                    <img src="./img/product_hero_slider_tech_background_1.webp" loading="lazy" class="w3-image" alt="Hero Slider Image 1 (deep gradient tech abstract background) of the RemotoJob Filter (Chrome Extension) v1.0" width="1376" height="768">
+                </div>
+                <div class="w3-col s12 m6 l3 w3-margin-top w3-hover-opacity">
+                    <img src="./img/product_hero_slider_tech_background_2.webp" loading="lazy" class="w3-image" alt="Hero Slider Image 2 (deep gradient tech abstract background) of the RemotoJob Filter (Chrome Extension) v1.0" width="1376" height="768">
+                </div>
+                <div class="w3-col s12 m6 l3 w3-margin-top w3-hover-opacity">
+                    <img src="./img/product_hero_slider_tech_background_3.webp" loading="lazy" class="w3-image" alt="Hero Slider Image 3 (deep gradient tech abstract background) of the RemotoJob Filter (Chrome Extension) v1.0" width="1376" height="768">
+                </div>
+                <div class="w3-col s12 m6 l3 w3-margin-top w3-hover-opacity">
+                    <img src="./img/enterprise_hero_image.webp" loading="lazy" class="w3-image" alt="Hero Image of the Enterprise" width="1376" height="768">
+                </div>
+                <div class="w3-col s12 m6 l3 w3-margin-top w3-hover-opacity">
+                    <img src="./img/products_hero_image.webp" loading="lazy" class="w3-image" alt="Hero Image of the Enterprise Products" width="1376" height="768">
+                </div>
+                <div class="w3-col s12 m6 l3 w3-margin-top w3-hover-opacity">
+                    <img src="./img/about_hero_image.webp" loading="lazy" class="w3-image" alt="Hero Image of About Section" width="1376" height="768">
+                </div>
+                <div class="w3-col s12 m6 l3 w3-margin-top w3-hover-opacity">
+                    <img src="./img/contact_hero_image.webp" loading="lazy" class="w3-image" alt="Hero Image of Contact Section" width="1376" height="768">
+                </div>
+                <div class="w3-col s12 m6 l3 w3-margin-top w3-hover-opacity">
+                    <img src="./img/products_remoto_job_filter.webp" loading="lazy" class="w3-image" alt="Responsive Mockup of the RemotoJob Filter (Chrome Extension) v1.0" width="1376" height="768">
+                </div>
+                <div class="w3-col s12 m6 l3 w3-margin-top w3-hover-opacity">
+                    <img src="./img/products_live_sports_streaming.webp" loading="lazy" class="w3-image" alt="Responsive Mockup of the Live Sports Streaming (Webapp) v1.0" width="1376" height="768">
+                </div>
+                <div class="w3-col s12 m6 l3 w3-margin-top w3-hover-opacity">
+                    <img src="./img/product_hero_slider_blue_white_1.webp" loading="lazy" class="w3-image" alt="Hero Slider Image 1 (royal blue and crisp white background) of the RemotoJob Filter (Chrome Extension) v1.0" width="1376" height="768">
+                </div>
+                <div class="w3-col s12 m6 l3 w3-margin-top w3-hover-opacity">
+                    <img src="./img/product_hero_slider_blue_white_2.webp" loading="lazy" class="w3-image" alt="Hero Slider Image 2 (royal blue and crisp white background) of the RemotoJob Filter (Chrome Extension) v1.0" width="1376" height="768">
+                </div>
+                <div class="w3-col s12 m6 l3 w3-margin-top w3-hover-opacity">
+                    <img src="./img/product_hero_slider_blue_white_3.webp" loading="lazy" class="w3-image" alt="Hero Slider Image 3 (royal blue and crisp white background) of the RemotoJob Filter (Chrome Extension) v1.0" width="1376" height="768">
+                </div>
+                <div class="w3-col s12 m6 l3 w3-margin-top w3-hover-opacity">
+                    <img src="./img/product_hero_slider_metallized_1.webp" loading="lazy" class="w3-image" alt="Hero Slider Image 1 (skeuomorphism) of the RemotoJob Filter (Chrome Extension) v1.0" width="1376" height="768">
+                </div>
+                <div class="w3-col s12 m6 l3 w3-margin-top w3-hover-opacity">
+                    <img src="./img/product_hero_slider_metallized_2.webp" loading="lazy" class="w3-image" alt="Hero Slider Image 2 (skeuomorphism) of the RemotoJob Filter (Chrome Extension) v1.0" width="1376" height="768">
+                </div>
+                <div class="w3-col s12 m6 l3 w3-margin-top w3-hover-opacity">
+                    <img src="./img/product_hero_slider_metallized_3.webp" loading="lazy" class="w3-image" alt="Hero Slider Image 3 (skeuomorphism) of the RemotoJob Filter (Chrome Extension) v1.0" width="1376" height="768">
+                </div>
+                <div class="w3-col s12 m6 l3 w3-margin-top w3-hover-opacity">
+                    <img src="./img/product_hero_slider_neon_glow_1.webp" loading="lazy" class="w3-image" alt="Hero Slider Image 1 (neon glow) of the RemotoJob Filter (Chrome Extension) v1.0" width="1376" height="768">
+                </div>
+                <div class="w3-col s12 m6 l3 w3-margin-top w3-hover-opacity">
+                    <img src="./img/product_hero_slider_neon_glow_2.webp" loading="lazy" class="w3-image" alt="Hero Slider Image 2 (neon glow) of the RemotoJob Filter (Chrome Extension) v1.0" width="1376" height="768">
+                </div>
+                <div class="w3-col s12 m6 l3 w3-margin-top w3-hover-opacity">
+                    <img src="./img/product_hero_slider_neon_glow_3.webp" loading="lazy" class="w3-image" alt="Hero Slider Image 3 (neon glow) of the RemotoJob Filter (Chrome Extension) v1.0" width="1376" height="768">
+                </div>
+                <div class="w3-col s12 m6 l3 w3-margin-top w3-hover-opacity">
+                    <img src="./img/product_hero_slider_neumorphism_1.webp" loading="lazy" class="w3-image" alt="Hero Slider Image 1 (neumorphism) of the RemotoJob Filter (Chrome Extension) v1.0" width="1376" height="768">
+                </div>
+                <div class="w3-col s12 m6 l3 w3-margin-top w3-hover-opacity">
+                    <img src="./img/product_hero_slider_neumorphism_2.webp" loading="lazy" class="w3-image" alt="Hero Slider Image 2 (neumorphism) of the RemotoJob Filter (Chrome Extension) v1.0" width="1376" height="768">
+                </div>
+                <div class="w3-col s12 m6 l3 w3-margin-top w3-hover-opacity">
+                    <img src="./img/product_hero_slider_neumorphism_3.webp" loading="lazy" class="w3-image" alt="Hero Slider Image 3 (neumorphism) of the RemotoJob Filter (Chrome Extension) v1.0" width="1376" height="768">
+                </div>
+                <div class="w3-col s12 m6 l3 w3-margin-top w3-hover-opacity">
+                    <img src="./img/product_hero_slider_pastel_tech_1.webp" loading="lazy" class="w3-image" alt="Hero Slider Image 1 (pastel tech gradient) of the RemotoJob Filter (Chrome Extension) v1.0" width="1376" height="768">
+                </div>
+                <div class="w3-col s12 m6 l3 w3-margin-top w3-hover-opacity">
+                    <img src="./img/product_hero_slider_pastel_tech_2.webp" loading="lazy" class="w3-image" alt="Hero Slider Image 2 (pastel tech gradient) of the RemotoJob Filter (Chrome Extension) v1.0" width="1376" height="768">
+                </div>
+                <div class="w3-col s12 m6 l3 w3-margin-top w3-hover-opacity">
+                    <img src="./img/product_hero_slider_pastel_tech_3.webp" loading="lazy" class="w3-image" alt="Hero Slider Image 3 (pastel tech gradient) of the RemotoJob Filter (Chrome Extension) v1.0" width="1376" height="768">
+                </div>
+            </div>
+            <div class="w3-center w3-padding-32">
+                <div class="w3-bar">
+                    <button class="w3-bar-item w3-button w3-hover-theme w3-ripple">&laquo;</button><!-- « -->
+                    <button class="w3-bar-item w3-button w3-hover-theme w3-ripple">1</button>
+                    <button class="w3-bar-item w3-button w3-hover-theme w3-ripple">2</button>
+                    <button class="w3-bar-item w3-button w3-hover-theme w3-ripple">3</button>
+                    <button class="w3-bar-item w3-button w3-hover-theme w3-ripple">4</button>
+                    <button class="w3-bar-item w3-button w3-hover-theme w3-ripple">5</button>
+                    <button class="w3-bar-item w3-button w3-hover-theme w3-ripple">6</button>
+                    <button class="w3-bar-item w3-button w3-hover-theme w3-ripple">&raquo;</button><!-- » -->
+                </div>
+            </div>
+            <br>
         </div>
 
         <!-- Fourth Parallax Image with About Text -->
-        <div class="bg-img-4 w3-display-container w3-grayscale-min">
+        <div id="aboutHero" class="w3-display-container">
             <div class="w3-display-middle">
                 <!-- color -->
-                <span class="w3-xxlarge w3-text-theme w3-wide">ABOUT</span>
+                <span class="w3-xxxlarge w3-text-white w3-wide w3-bold">ABOUT</span>
             </div>
         </div>
 
         <!-- Container (About Section) -->
-        <div id="about" class="w3-content w3-container w3-padding-64">
+        <div id="about" class="w3-auto w3-container w3-padding-64">
             <div class="w3-center">
-                <h3>Christian Santiago Pichucho</h3>
+                <h3 class="w3-text-black">Christian Santiago Pichucho</h3>
                 <p><em>Software Engineer and Data Scientist.</em><br>Passionate about developing functional products that solve business problems and drive better decision-making.</p>
                 <br>
-
-                <img src="https://www.w3schools.com/w3images/profile_girl.jpg" class="w3-image w3-hide-medium w3-hide-large w3-round" width="300" height="400">
-                <img src="https://www.w3schools.com/w3images/profile_girl.jpg" class="w3-image w3-hide-small w3-hide-large w3-round" width="390" height="520">
-                <img src="https://www.w3schools.com/w3images/profile_girl.jpg" class="w3-image w3-hide-small w3-hide-medium w3-round" width="480" height="640">
+                <img src="./img/about_headshot.webp" loading="lazy" class="w3-image w3-round-large">
             </div>
             <div class="w3-row w3-container w3-justify">
                 <div class="w3-col m6 w3-padding">
                     <p>Combining the roles of a Software Engineer and a Data Scientist offers unmatched strategic advantages to any modern tech enterprise. By bridging the gap between robust application development and advanced analytical insights, this dual professional builds solutions that are not only high-performing and scalable, but also deeply data-driven. Instead of relying on guesswork, products are intelligently shaped to anticipate user behavior, automate complex decisions, and optimize operational efficiency. This seamless synergy eliminates traditional communication silos between engineering and data teams, drastically accelerating time-to-market. Ultimately, this professional translates raw data into tangible strategic value, empowering the company to increase profitability, reduce overhead costs, and continuously deliver functional digital products that solve real business problems and drive better decision-making across all levels.</p>
                 </div>
-                <!-- Hide this text on small devices -->
                 <div class="w3-col m6 w3-padding w3-hide-small">
                     <p>As a versatile technologist, I truly thrive on designing, developing, and maintaining large-scale applications, websites, backend systems, and distributed architectures. Passionate about writing clean, modular, scalable, and fault-tolerant code, my ultimate satisfaction comes from seeing programs run swiftly and securely while being utilized by thousands or millions of users. Working fluidly with languages like Java, JavaScript, Python, or C#, along with version control, databases, and cloud platforms, I build rock-solid infrastructure. Simultaneously, I possess a deep passion for diving into massive volumes of information to uncover hidden insights, applying statistical models, probability, and number theory. By training predictive algorithms and utilizing Python, SQL, or R libraries, I effortlessly transform complex datasets into powerful foresight.</p>
                 </div>
             </div>
-            <hr>
+            <hr class="w3-border-theme">
+            <!-- Tech Stack -->
             <div class="w3-container">
-                <h4 class="w3-padding-16">Technical Skills</h4>
+                <h4 class="w3-text-black w3-padding-16">Technical Skills</h4>
                 <div>
-                    <p class="w3-wide"><i class="fa fa-share-alt"></i>Advanced Distributed Systems & Cloud Architecture</p>
-                    <!-- color -->
-                    <div class="w3-light-grey">
-                        <!-- color -->
-                        <div class="w3-container w3-padding-small w3-theme-gradient w3-center style-width-60">60%</div>
+                    <p class="w3-wide">
+                        <span class="material-symbols-outlined w3-xlarge">account_tree</span> Advanced Distributed Systems & Cloud Architecture
+                    </p>
+                    <div class="w3-theme-l4">
+                        <div class="w3-container w3-theme-gradient w3-center style-width-60">60%</div>
                     </div>
                 </div>
                 <div>
-                    <p class="w3-wide"><i class="fa fa-code"></i>Full-Stack Engineering & Clean Code</p>
-                    <!-- color -->
-                    <div class="w3-light-grey">
-                        <!-- color -->
-                        <div class="w3-container w3-padding-small w3-theme-gradient w3-center style-width-80">80%</div>
+                    <p class="w3-wide">
+                        <span class="material-symbols-outlined w3-xlarge">code_blocks</span> Full-Stack Engineering & Clean Code
+                    </p>
+                    <div class="w3-theme-l4">
+                        <div class="w3-container w3-theme-gradient w3-center style-width-80">80%</div>
                     </div>
                 </div>
                 <div>
-                    <p class="w3-wide"><i class="fa fa-tasks"></i>DevOps, Automation & CI/CD Pipelines</p>
-                    <!-- color -->
-                    <div class="w3-light-grey">
-                        <!-- color -->
-                        <div class="w3-container w3-padding-small w3-theme-gradient w3-center style-width-80">80%</div>
+                    <p class="w3-wide">
+                        <span class="material-symbols-outlined w3-xlarge">list_alt</span> DevOps, Automation & CI/CD Pipelines
+                    </p>
+                    <div class="w3-theme-l4">
+                        <div class="w3-container w3-theme-gradient w3-center style-width-80">80%</div>
                     </div>
                 </div>
                 <div>
-                    <p class="w3-wide"><i class="fa fa-line-chart"></i>Strategic Data Translation & Business Value</p>
-                    <!-- color -->
-                    <div class="w3-light-grey">
-                        <!-- color -->
-                        <div class="w3-container w3-padding-small w3-theme-gradient w3-center style-width-60">60%</div>
+                    <p class="w3-wide">
+                        <span class="material-symbols-outlined w3-xlarge">finance_mode</span> Strategic Data Translation & Business Value
+                    </p>
+                    <div class="w3-theme-l4">
+                        <div class="w3-container w3-theme-gradient w3-center style-width-60">60%</div>
                     </div>
                 </div>
                 <div>
-                    <p class="w3-wide"><i class="fa fa-area-chart"></i>Predictive Machine Learning & Algorithms</p>
-                    <!-- color -->
-                    <div class="w3-light-grey">
-                        <!-- color -->
-                        <div class="w3-container w3-padding-small w3-theme-gradient w3-center style-width-60">60%</div>
+                    <p class="w3-wide">
+                        <span class="material-symbols-outlined w3-xlarge">neurology</span> Predictive Machine Learning & Algorithms
+                    </p>
+                    <div class="w3-theme-l4">
+                        <div class="w3-container w3-theme-gradient w3-center style-width-60">60%</div>
                     </div>
                 </div>
                 <div>
-                    <p class="w3-wide"><i class="fa fa-bar-chart"></i>Applied Statistics & Mathematical Modeling</p>
-                    <!-- color -->
-                    <div class="w3-light-grey">
-                        <!-- color -->
-                        <div class="w3-container w3-padding-small w3-theme-gradient w3-center style-width-70">70%</div>
+                    <p class="w3-wide">
+                        <span class="material-symbols-outlined w3-xlarge">monitoring</span> Applied Statistics & Mathematical Modeling
+                    </p>
+                    <div class="w3-theme-l4">
+                        <div class="w3-container w3-theme-gradient w3-center style-width-70">70%</div>
                     </div>
                 </div>
                 <div>
-                    <p class="w3-wide"><i class="fa fa-database"></i>Advanced Data Engineering & Querying</p>
-                    <!-- color -->
-                    <div class="w3-light-grey">
-                        <!-- color -->
-                        <div class="w3-container w3-padding-small w3-theme-gradient w3-center style-width-90">90%</div>
+                    <p class="w3-wide">
+                        <span class="material-symbols-outlined w3-xlarge">database_search</span> Advanced Data Engineering & Querying
+                    </p>
+                    <div class="w3-theme-l4">
+                        <div class="w3-container w3-theme-gradient w3-center style-width-90">90%</div>
                     </div>
                 </div>
                 <div class="w3-row w3-center w3-margin-top">
-                    <!-- color -->
-                    <div class="w3-quarter w3-light-grey w3-hover-text-theme w3-margin-top">
-                        <span class="w3-xlarge">14+</span><br>
-                        Tech Partners
+                    <div class="w3-quarter w3-theme-l4 w3-hover-text-theme w3-margin-top">
+                        <span class="w3-xlarge">14+</span><br>Tech Partners
                     </div>
-                    <!-- color -->
-                    <div class="w3-quarter w3-light-grey w3-hover-text-theme w3-margin-top">
-                        <span class="w3-xlarge">55+</span><br>
-                        Projects Done
+                    <div class="w3-quarter w3-theme-l4 w3-hover-text-theme w3-margin-top">
+                        <span class="w3-xlarge">55+</span><br>Projects Done
                     </div>
-                    <!-- color -->
-                    <div class="w3-quarter w3-light-grey w3-hover-text-theme w3-margin-top">
-                        <span class="w3-xlarge">89+</span><br>
-                        Clients Served
+                    <div class="w3-quarter w3-theme-l4 w3-hover-text-theme w3-margin-top">
+                        <span class="w3-xlarge">89+</span><br>Clients Served
                     </div>
-                    <!-- color -->
-                    <div class="w3-quarter w3-light-grey w3-hover-text-theme w3-margin-top">
-                        <span class="w3-xlarge">150+</span><br>
-                        Commits
+                    <div class="w3-quarter w3-theme-l4 w3-hover-text-theme w3-margin-top">
+                        <span class="w3-xlarge">150+</span><br>Commits
                     </div>
                 </div>
                 <div class="w3-section">
-                    <!-- color -->
-                    <button class="w3-button w3-theme-gradient w3-padding-large w3-section w3-hover-theme w3-ripple">
-                        <i class="fa fa-download"></i> Download <span class="w3-hide-small">Resume</span><span class="w3-hide-medium w3-hide-large">CV</span>
+                    <button class="w3-button w3-theme-gradient w3-hover-theme w3-section w3-padding-large w3-ripple">
+                        <span class="material-symbols-outlined w3-large">cloud_download</span> Download <span class="w3-hide-small">Resume</span><span class="w3-hide-medium w3-hide-large">CV</span>
                     </button>
                 </div>
             </div>
-            <hr>
+            <hr class="w3-border-theme">
             <!-- Testimonials -->
             <div class="w3-container">
-                <h4 class="w3-padding-16">My Reputation</h4>
+                <h4 class="w3-text-black w3-padding-16">My Reputation</h4>
                 <div class="w3-flex">
-                    <img src="https://www.w3schools.com/w3images/bandmember.jpg" class="w3-circle w3-opacity-min" alt="Avatar">
-                    <!-- color -->
+                    <img src="./img/about_headshot_ada_lovelace.webp" loading="lazy" class="w3-circle w3-opacity-min" alt="Avatar">
                     <div>
-                        <p><span class="w3-large w3-text-black">Chris Fox.</span> CEO at Mighty Schools.</p>
-                        <p>Chris Pichucho saved us from a web disaster.</p>
+                        <p><span class="w3-large w3-text-black">Ada Lovelace.</span> First Programmer.</p>
+                        <p>The Analytical Engine has no pretensions whatever to originate anything. It can do whatever we know how to order it to perform.</p>
                     </div>
                 </div>
                 <div class="w3-flex">
-                    <img src="https://www.w3schools.com/w3images/avatar_g2.jpg" class="w3-circle w3-opacity-min" alt="Avatar">
-                    <!-- color -->
+                    <img src="./img/about_headshot_alan_turing.webp" loading="lazy" class="w3-circle w3-opacity-min" alt="Avatar">
                     <div>
-                        <p><span class="w3-large w3-text-black">Rebecca Flex.</span> CTO at Company.</p>
-                        <p>No one is better than Chris Pichucho.</p>
+                        <p><span class="w3-large w3-text-black">Alan Turing.</span> Turing Machine Creator.</p>
+                        <p>If a machine can think, it might think more intelligently than we do, and then where should we be?</p>
                     </div>
                 </div>
                 <div class="w3-flex">
-                    <img src="https://www.w3schools.com/w3images/avatar.jpg" class="w3-circle w3-opacity-min" alt="Avatar">
-                    <!-- color -->
+                    <img src="./img/about_headshot_grace_hopper.webp" loading="lazy" class="w3-circle w3-opacity-min" alt="Avatar">
                     <div>
-                        <p><span class="w3-large w3-text-black">Chandler Bing.</span> CDO at Soft Bank.</p>
-                        <p>Christian Pichucho is just awesome. I am so happy to have met him!</p>
+                        <p><span class="w3-large w3-text-black">Grace Hopper.</span> First Compiler Creator.</p>
+                        <p>Leadership is a two-way street, loyalty up and loyalty down. Respect for one’s superiors; care for one’s crew.</p>
+                    </div>
+                </div>
+                <div class="w3-flex">
+                    <img src="./img/about_headshot_john_backus.webp" loading="lazy" class="w3-circle w3-opacity-min" alt="Avatar">
+                    <div>
+                        <p><span class="w3-large w3-text-black">John Backus.</span> IBM FORTRAN Team Leader.</p>
+                        <p>You need the willingness to fail all the time.</p>
+                    </div>
+                </div>
+                <div class="w3-flex">
+                    <img src="./img/about_headshot_john_mccarthy.webp" loading="lazy" class="w3-circle w3-opacity-min" alt="Avatar">
+                    <div>
+                        <p><span class="w3-large w3-text-black">John McCarthy.</span> Lisp Creator.</p>
+                        <p>I don't see that human intelligence is something that humans can never understand.</p>
+                    </div>
+                </div>
+                <div class="w3-flex">
+                    <img src="./img/about_headshot_dennis_ritchie.webp" loading="lazy" class="w3-circle w3-opacity-min" alt="Avatar">
+                    <div>
+                        <p><span class="w3-large w3-text-black">Dennis Ritchie.</span> C&nbsp;Creator.</p><!-- non-breaking space -->
+                        <p>The only way to learn a new programming language is by writing programs in it.</p>
+                    </div>
+                </div>
+                <div class="w3-flex">
+                    <img src="./img/about_headshot_ken_thompson.webp" loading="lazy" class="w3-circle w3-opacity-min" alt="Avatar">
+                    <div>
+                        <p><span class="w3-large w3-text-black">Ken Thompson.</span> C&nbsp;Creator.</p><!-- non-breaking space -->
+                        <p>When in doubt, use brute force.</p>
                     </div>
                 </div>
             </div>
-            <hr>
-            <div class="w3-container">
-                <h4 class="w3-padding-16">How much I charge</h4>
-                <div class="w3-row-padding w3-stretch">
-                    <div class="w3-half w3-margin-bottom">
-                        <ul class="w3-ul w3-center w3-opacity-min w3-hover-opacity-off w3-card w3-hover-shadow">
-                            <!-- color -->
-                            <li class="w3-theme-l3 w3-xlarge w3-padding-32">Basic</li>
-                            <li class="w3-padding-16">Web Design</li>
-                            <li class="w3-padding-16">Photography</li>
-                            <li class="w3-padding-16">5GB Storage</li>
-                            <li class="w3-padding-16">Mail Support</li>
-                            <li class="w3-padding-16">
-                                <h3 class="w3-wide">$ 10</h3>
-                                <span class="w3-opacity">per month</span>
-                            </li>
-                            <!-- color -->
-                            <li class="w3-light-grey w3-padding-24">
-                                <!-- color -->
-                                <button class="w3-button w3-theme-gradient w3-padding-large w3-hover-theme w3-ripple">Sign Up</button>
-                            </li>
-                        </ul>
-                    </div>
-                    <div class="w3-half w3-margin-bottom">
-                        <ul class="w3-ul w3-center w3-opacity-min w3-hover-opacity-off w3-card w3-hover-shadow">
-                            <!-- color -->
-                            <li class="w3-theme-gradient w3-xlarge w3-padding-32">Pro</li>
-                            <li class="w3-padding-16">Web Design</li>
-                            <li class="w3-padding-16">Photography</li>
-                            <li class="w3-padding-16">50GB Storage</li>
-                            <li class="w3-padding-16">Endless Support</li>
-                            <li class="w3-padding-16">
-                                <h3 class="w3-wide">$ 25</h3>
-                                <span class="w3-opacity">per month</span>
-                            </li>
-                            <!-- color -->
-                            <li class="w3-light-grey w3-padding-24">
-                                <!-- color -->
-                                <button class="w3-button w3-theme-gradient w3-padding-large w3-hover-theme w3-ripple">Sign Up</button>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
+            <br>
+            <br>
         </div>
 
         <!-- Fifth Parallax Image with Contact Text -->
-        <div class="bg-img-5 w3-display-container w3-opacity-min">
+        <div id="contactHero" class="w3-display-container">
             <div class="w3-display-middle">
                 <!-- color -->
-                <span class="w3-xxlarge w3-text-theme w3-wide">CONTACT</span>
+                <span class="w3-xxxlarge w3-text-white w3-wide w3-bold">CONTACT</span>
             </div>
         </div>
 
         <!-- Container (Contact Section) -->
-        <div id="contact" class="w3-content w3-container w3-padding-64">
-            <h3 class="w3-center">Where I work</h3>
+        <div id="contact" class="w3-auto w3-container w3-padding-64">
+            <h3 class="w3-center w3-text-black">Where I Work</h3>
             <p class="w3-center"><em>I'd love your feedback!</em><br>Do you want me to develop for you?</p>
             <br>
 
             <div class="w3-row-padding w3-flex w3-padding">
                 <div class="w3-col w3-hide-small">
-                    <img src="img/quito.webp" loading="lazy" class="w3-image w3-round-large" alt="Quito" width="612" height="406">
+                    <img src="img/contact_quito.webp" loading="lazy" class="w3-image w3-round-large" alt="Quito" width="612" height="406">
                 </div>
                 <div class="w3-col w3-large">
                     <div class="w3-row w3-flex w3-padding-small">
-                        <!-- color -->
-                        <i class="fa fa-map-marker fa-fw w3-col w3-text-light-blue w3-xlarge"></i>
+                        <span class="material-symbols-outlined w3-col w3-xlarge w3-text-theme-light">location_on</span>
                         <div class="w3-col w3-margin-left">Quito, Ec</div>
                     </div>
                     <div class="w3-row w3-flex w3-padding-small">
-                        <!-- color -->
-                        <i class="fa fa-user fa-fw w3-col w3-text-light-blue w3-xlarge"></i>
+                        <span class="material-symbols-outlined w3-col w3-xlarge w3-text-theme-light">person</span>
                         <div class="w3-col w3-margin-left">Christian Santiago Pichucho</div>
                     </div>
                     <div class="w3-row w3-flex w3-padding-small">
-                        <!-- color -->
-                        <i class="fa fa-envelope fa-fw w3-col w3-text-light-blue w3-xlarge"></i>
+                        <span class="material-symbols-outlined w3-col w3-xlarge w3-text-theme-light">mail</span>
                         <div class="w3-col w3-margin-left">chrisanthyago.<wbr>developer@<wbr>gmail.<wbr>com</div><!-- word-break-opportunity -->
                     </div>
                     <div class="w3-row w3-flex w3-padding-small">
-                        <!-- color -->
-                        <i class="fa fa-phone fa-fw w3-col w3-text-light-blue w3-xlarge"></i>
+                        <span class="material-symbols-outlined w3-col w3-xlarge w3-text-theme-light">call</span>
                         <div class="w3-col w3-margin-left">+593 99 293 8855</div>
                     </div>
                 </div>
@@ -906,7 +832,7 @@
                 <div class="w3-row-padding">
                     <div class="w3-half w3-margin-top">
                         <input
-                            class="w3-input w3-border w3-border-light-blue"
+                            class="w3-input w3-border w3-border-theme"
                             type="text"
                             name="Name"
                             placeholder="Name"
@@ -918,7 +844,7 @@
                     </div>
                     <div class="w3-half w3-section">
                         <input
-                            class="w3-input w3-border w3-border-light-blue"
+                            class="w3-input w3-border w3-border-theme"
                             type="text"
                             name="LastName"
                             placeholder="Last name"
@@ -932,7 +858,7 @@
                 <div class="w3-row-padding">
                     <div class="w3-col">
                         <input
-                            class="w3-input w3-margin-bottom w3-border w3-border-light-blue"
+                            class="w3-input w3-margin-bottom w3-border w3-border-theme"
                             type="email"
                             name="Email"
                             placeholder="Email"
@@ -944,7 +870,7 @@
                     </div>
                     <div class="w3-col">
                         <input
-                            class="w3-input w3-margin-bottom w3-border w3-border-light-blue"
+                            class="w3-input w3-margin-bottom w3-border w3-border-theme"
                             type="text"
                             name="Subject"
                             placeholder="Subject"
@@ -954,7 +880,7 @@
                     </div>
                     <div class="w3-col">
                         <textarea
-                            class="w3-input w3-margin-bottom w3-border w3-border-light-blue"
+                            class="w3-input w3-margin-bottom w3-border w3-border-theme"
                             type="text"
                             name="Message"
                             placeholder="Message"
@@ -965,54 +891,49 @@
                             required></textarea>
                     </div>
                 </div>
-                <!-- color -->
                 <button
                     type="submit"
-                    class="w3-button w3-theme-gradient w3-right w3-margin-right w3-section w3-hover-theme w3-ripple">
-                    <i class="fa fa-paper-plane"></i> Send Message
+                    class="w3-button w3-right w3-theme-gradient w3-hover-theme w3-section w3-margin-right w3-padding-large w3-ripple">
+                    <span class="material-symbols-outlined w3-large">send</span> Send Message
                 </button>
             </form>
         </div>
 
         <!-- Footer -->
-        <!-- color -->
-        <footer class="w3-center w3-black w3-padding-64 w3-opacity-min w3-hover-opacity-off">
-            <div class="w3-xlarge w3-section">
-                <i class="fa fa-facebook-official w3-hover-opacity w3-opacity w3-hover-opacity-off"></i>
-                <i class="fa fa-instagram w3-hover-opacity w3-opacity w3-hover-opacity-off"></i>
-                <i class="fa fa-snapchat w3-hover-opacity w3-opacity w3-hover-opacity-off"></i>
-                <i class="fa fa-pinterest-p w3-hover-opacity w3-opacity w3-hover-opacity-off"></i>
-                <i class="fa fa-twitter w3-hover-opacity w3-opacity w3-hover-opacity-off"></i>
-                <i class="fa fa-linkedin w3-hover-opacity w3-opacity w3-hover-opacity-off"></i>
+        <footer class="w3-center w3-theme-dark w3-padding-64 w3-opacity-min w3-hover-opacity-off">
+            <div class="w3-xxlarge w3-section">
+                <svg class="w3-opacity-min w3-hover-opacity-off" fill="currentColor" width="1em" height="1em"><use href="./img/sprite.svg#facebook"></use></svg>
+                <svg class="w3-opacity-min w3-hover-opacity-off" fill="currentColor" width="1em" height="1em"><use href="./img/sprite.svg#instagram"></use></svg>
+                <svg class="w3-opacity-min w3-hover-opacity-off" fill="currentColor" width="1em" height="1em"><use href="./img/sprite.svg#snapchat"></use></svg>
+                <svg class="w3-opacity-min w3-hover-opacity-off" fill="currentColor" width="1em" height="1em"><use href="./img/sprite.svg#pinterest"></use></svg>
+                <svg class="w3-opacity-min w3-hover-opacity-off" fill="currentColor" width="1em" height="1em"><use href="./img/sprite.svg#twitter"></use></svg>
+                <svg class="w3-opacity-min w3-hover-opacity-off" fill="currentColor" width="1em" height="1em"><use href="./img/sprite.svg#linkedin"></use></svg>
             </div>
-            <!-- color -->
-            <p class="w3-opacity">Powered by <a href="https://www.eXPerta.com" class="w3-hover-text-blue" title="eXPerta" target="_blank">www.eXPerta.com</a></p>
+            <p class="w3-xlarge w3-opacity-min w3-hover-opacity-off">
+                Powered by <a href="#enterpriseHero" class="w3-xxlarge w3-text-black w3-hover-text-theme w3-bold" title="eXPerta">e<spam class="w3-text-theme">xp</spam>erta</a>
+            </p>
         </footer>
 
         <!-- Go to top button -->
-        <!-- color -->
-        <a id="btnGoToTop" href="#" class="w3-button w3-text-theme w3-hide w3-hover-theme w3-ripple" title="Go to top">
-            <i class="fa fa-arrow-up"></i>
+        <a id="btnGoToTop" href="#" class="w3-button w3-text-theme w3-hover-theme w3-ripple w3-hide" title="Go to top">
+            <span class="material-symbols-outlined">change_history</span>
         </a>
 
         <!-- Modal for download app -->
         <div id="mdlDownload" class="w3-modal w3-animate-opacity w3-padding-16">
             <div class="w3-modal-content w3-padding-large">
                 <div class="w3-container">
-                    <!-- color -->
-                    <button class="w3-button w3-display-topright w3-xlarge w3-hover-light-blue w3-ripple" title="Close Window">
-                        <i class="fa fa-remove"></i>
+                    <button class="w3-button w3-display-topright w3-text-theme w3-hover-theme w3-xlarge w3-ripple" title="Close Window">
+                        <span class="material-symbols-outlined">close</span>
                     </button>
-                    <h2 class="w3-text-theme w3-wide">DOWN&#x200B;LOAD</h2><!-- zero-width space -->
-                    <i class="fa fa-android w3-text-theme w3-xlarge"></i>
-                    <i class="fa fa-apple w3-text-theme w3-xlarge"></i>
-                    <i class="fa fa-windows w3-text-theme w3-xlarge"></i>
-                    <p>Download the app in AppStore, Google Play or Microsoft Store.</p>
+                    <h2 class="w3-text-theme w3-wide">DOWN<wbr>LOAD</h2><!-- word-break-opportunity -->
+                    <svg class="w3-text-theme w3-xlarge" fill="currentColor" width="1em" height="1em"><use href="./img/sprite.svg#chrome"></use></svg>
+                    <p>Download The RemotoJob Filter (Chrome Extension) v1.0.</p>
                     <form action="https://www.w3schools.com/action_page.php" target="_blank">
                         <div class="w3-row-padding w3-stretch">
                             <div class="w3-half w3-margin-top">
                                 <input
-                                    class="w3-input w3-border w3-border-light-blue"
+                                    class="w3-input w3-border w3-border-theme"
                                     type="text"
                                     name="Name"
                                     placeholder="Name"
@@ -1024,7 +945,7 @@
                             </div>
                             <div class="w3-half w3-section">
                                 <input
-                                    class="w3-input w3-border w3-border-light-blue"
+                                    class="w3-input w3-border w3-border-theme"
                                     type="text"
                                     name="LastName"
                                     placeholder="Last name"
@@ -1038,7 +959,7 @@
                         <div class="w3-row-padding w3-stretch">
                             <div class="w3-col">
                                 <input
-                                    class="w3-input w3-margin-bottom w3-border w3-border-light-blue"
+                                    class="w3-input w3-margin-bottom w3-border w3-border-theme"
                                     type="email"
                                     name="Email"
                                     placeholder="Email"
@@ -1049,11 +970,10 @@
                                     required>
                             </div>
                         </div>
-                        <!-- color -->
                         <button
                             type="submit"
-                            class="w3-button w3-block w3-theme-gradient w3-padding-large w3-section w3-hover-theme w3-ripple">
-                            <i class="fa fa-download"></i> Download App
+                            class="w3-button w3-block w3-theme-gradient w3-hover-theme w3-section w3-padding-large w3-ripple">
+                            <span class="material-symbols-outlined w3-large">cloud_download</span> Download App
                         </button>
                     </form>
                 </div>
@@ -1064,18 +984,17 @@
         <div id="mdlContact" class="w3-modal w3-animate-opacity w3-padding-16">
             <div class="w3-modal-content w3-padding-large">
                 <div class="w3-container">
-                    <!-- color -->
-                    <button class="w3-button w3-display-topright w3-xlarge w3-hover-light-blue w3-ripple" title="Close Window">
-                        <i class="fa fa-remove"></i>
+                    <button class="w3-button w3-display-topright w3-text-theme w3-hover-theme w3-xlarge w3-ripple" title="Close Window">
+                        <span class="material-symbols-outlined">close</span>
                     </button>
-                    <h2 class="w3-text-theme w3-wide">CON&#x200B;TACT</h2><!-- zero-width space -->
-                    <i class="fa fa-user w3-text-theme w3-xlarge"></i> <span class="w3-text-theme w3-xlarge">Webmaster</span>
+                    <h2 class="w3-text-theme w3-wide">CON<wbr>TACT</h2><!-- word-break-opportunity -->
+                    <span class="w3-text-theme w3-xlarge"><span class="material-symbols-outlined w3-xxlarge">person</span><span>&nbsp;</span>Webmaster</span><!-- non-breaking space -->
                     <p>Fill out the form and fill me in with the details:</p>
                     <form action="https://www.w3schools.com/action_page.php" target="_blank">
                         <div class="w3-row-padding w3-stretch">
                             <div class="w3-half w3-margin-top">
                                 <input
-                                    class="w3-input w3-border w3-border-light-blue"
+                                    class="w3-input w3-border w3-border-theme"
                                     type="text"
                                     name="Name"
                                     placeholder="Name"
@@ -1087,7 +1006,7 @@
                             </div>
                             <div class="w3-half w3-section">
                                 <input
-                                    class="w3-input w3-border w3-border-light-blue"
+                                    class="w3-input w3-border w3-border-theme"
                                     type="text"
                                     name="LastName"
                                     placeholder="Last name"
@@ -1101,7 +1020,7 @@
                         <div class="w3-row-padding w3-stretch">
                             <div class="w3-col">
                                 <input
-                                    class="w3-input w3-margin-bottom w3-border w3-border-light-blue"
+                                    class="w3-input w3-margin-bottom w3-border w3-border-theme"
                                     type="email"
                                     name="Email"
                                     placeholder="Email"
@@ -1113,7 +1032,7 @@
                             </div>
                             <div class="w3-col">
                                 <input
-                                    class="w3-input w3-margin-bottom w3-border w3-border-light-blue"
+                                    class="w3-input w3-margin-bottom w3-border w3-border-theme"
                                     type="text"
                                     name="Subject"
                                     placeholder="Subject"
@@ -1123,7 +1042,7 @@
                             </div>
                             <div class="w3-col">
                                 <textarea
-                                    class="w3-input w3-margin-bottom w3-border w3-border-light-blue"
+                                    class="w3-input w3-margin-bottom w3-border w3-border-theme"
                                     type="text"
                                     name="Message"
                                     placeholder="Message"
@@ -1134,116 +1053,10 @@
                                     required></textarea>
                             </div>
                         </div>
-                        <!-- color -->
                         <button
                             type="submit"
-                            class="w3-button w3-block w3-theme-gradient w3-padding-large w3-section w3-hover-theme w3-ripple">
-                            <i class="fa fa-paper-plane"></i> Send Message
-                        </button>
-                    </form>
-                </div>
-            </div>
-        </div>
-
-        <!-- Modal for sign up -->
-        <div id="mdlSignUp" class="w3-modal w3-animate-opacity w3-padding-16">
-            <div class="w3-modal-content w3-padding-large">
-                <div class="w3-container">
-                    <!-- color -->
-                    <button class="w3-button w3-display-topright w3-xlarge w3-hover-light-blue w3-ripple" title="Close Window">
-                        <i class="fa fa-remove"></i>
-                    </button>
-                    <h2 class="w3-text-theme w3-wide">SIGN UP</h2>
-                    <i class="fa fa-users w3-text-theme w3-xlarge"></i> <span class="w3-text-theme w3-xlarge">Plan</span>
-                    <p>Create your account to get started and access all features.</p>
-                    <form action="https://www.w3schools.com/action_page.php" target="_blank">
-                        <div class="w3-row-padding w3-stretch">
-                            <div class="w3-half w3-margin-top">
-                                <label for="inpDoB">Date of birth:</label>
-                                <input
-                                    id="inpDoB"
-                                    class="w3-input w3-border w3-border-light-blue"
-                                    type="date"
-                                    name="Birthdate"
-                                    title="You must be at least 18 years old to sign up."
-                                    min="1906-09-24"
-                                    max="2008-09-24"
-                                    required>
-                            </div>
-                        </div>
-                        <div class="w3-row-padding w3-stretch">
-                            <div class="w3-half w3-margin-top">
-                                <input
-                                    class="w3-input w3-border w3-border-light-blue"
-                                    type="text"
-                                    name="Name"
-                                    placeholder="Name"
-                                    pattern="[A-Za-zñÑáéíóúÁÉÍÓÚ\s]+"
-                                    title="Only letters and spaces are allowed in the name field."
-                                    minlength="2"
-                                    maxlength="50"
-                                    required>
-                            </div>
-                            <div class="w3-half w3-section">
-                                <input
-                                    class="w3-input w3-border w3-border-light-blue"
-                                    type="text"
-                                    name="LastName"
-                                    placeholder="Last name"
-                                    pattern="[A-Za-zñÑáéíóúÁÉÍÓÚ\s]+"
-                                    title="Only letters and spaces are allowed in the last name field."
-                                    minlength="2"
-                                    maxlength="50"
-                                    required>
-                            </div>
-                        </div>
-                        <div class="w3-row-padding w3-stretch">
-                            <div class="w3-col">
-                                <input
-                                    class="w3-input w3-border w3-border-light-blue"
-                                    type="email"
-                                    name="Email"
-                                    placeholder="Email"
-                                    pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"
-                                    title="Please enter a valid email address."
-                                    minlength="5"
-                                    maxlength="50"
-                                    required>
-                            </div>
-                        </div>
-                        <div class="w3-row-padding w3-stretch">
-                            <div class="w3-half w3-margin-top">
-                                <input
-                                    id = "inpPwd"
-                                    class="w3-input w3-border w3-border-light-blue"
-                                    type="password"
-                                    name="Password"
-                                    placeholder="Password"
-                                    pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z])(?=.*[!@#$%^&*]).{8,}"
-                                    title="Password must contain at least one number, one uppercase letter, one lowercase letter, one special character (!@#$%^&*), and be at least 8 characters long."
-                                    minlength="8"
-                                    maxlength="30"
-                                    required>
-                            </div>
-                            <div class="w3-half w3-section">
-                                <input
-                                    id = "inpCPwd"
-                                    class="w3-input w3-border w3-border-light-blue"
-                                    type="password"
-                                    name="ConfirmPassword"
-                                    placeholder="Confirm password"
-                                    pattern=""
-                                    title="Passwords must match."
-                                    minlength="8"
-                                    maxlength="30"
-                                    required>
-                            </div>
-                        </div>
-                        <!-- color -->
-                        <button
-                            type="submit"
-                            class="w3-button w3-block w3-theme-gradient w3-padding-large w3-section w3-hover-theme w3-ripple">
-                            <i class="fa fa-user-plus w3-xlarge"></i> Sign Up User
+                            class="w3-button w3-block w3-theme-gradient w3-hover-theme w3-section w3-padding-large w3-ripple">
+                            <span class="material-symbols-outlined w3-large">send</span> Send Message
                         </button>
                     </form>
                 </div>
@@ -1251,15 +1064,13 @@
         </div>
 
         <!-- Modal for full size images on click-->
-        <!-- color -->
-        <div id="mdlImage" class="w3-modal w3-black w3-padding-64">
-            <!-- color -->
-            <button class="w3-button w3-display-topright w3-xlarge w3-hover-light-blue w3-ripple" title="Close Image">
-                <i class="fa fa-remove"></i>
+        <div id="mdlImage" class="w3-modal w3-theme-dark w3-padding-64">
+            <button class="w3-button w3-display-topright w3-hover-theme w3-xlarge w3-ripple" title="Close Image">
+                <span class="material-symbols-outlined">close</span>
             </button>
             <div class="w3-modal-content w3-center w3-transparent w3-animate-zoom">
-                <img id="imgImage" class="w3-image">
-                <p id="pImage" class="w3-opacity w3-large"></p>
+                <img id="imgImage" loading="lazy" class="w3-image">
+                <p id="pImage" class="w3-opacity-min w3-large"></p>
             </div>
         </div>
 

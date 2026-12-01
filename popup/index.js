@@ -3,47 +3,132 @@ document.getElementById("btnNavBlock").addEventListener("click", () => toggleCla
 document.getElementById("btnSearch").addEventListener("click", mouseEvent => searchText(mouseEvent.currentTarget));
 document.getElementById("navBlock").querySelectorAll("a[href]").forEach(item => item.addEventListener("click", () => toggleClassesById("navBlock", "w3-show")));
 document.getElementById("navBlock").querySelectorAll("a:not([href])").forEach(item => item.addEventListener("click", () => searchText(item)));
-document.getElementById("productSlide").querySelectorAll("button.open-download").forEach(item => item.addEventListener("click", () => toggleDisplayById("mdlDownload")));
+document.getElementById("productHero").querySelectorAll("button.open-download").forEach(item => item.addEventListener("click", () => toggleDisplayById("mdlDownload")));
+document.getElementById("productHero").querySelectorAll("div.w3-display-right > div.w3-opacity-min > button.w3-button, button.w3-display-bottommiddle").forEach(item => item.addEventListener("click", () => plusSlides(1)));
 document.getElementById("product").querySelectorAll("button.open-download").forEach(item => item.addEventListener("click", () => toggleDisplayById("mdlDownload")));
-document.getElementById("productSlide").querySelectorAll("button.w3-display-right, button.w3-display-bottommiddle").forEach(item => item.addEventListener("click", () => plusDivs(1)));
-document.getElementById("enterprise").querySelectorAll("div.w3-row-padding>div.w3-col>div.w3-card>div.w3-container").forEach(item => item.lastElementChild.addEventListener("click", () => openModalContact(item.firstElementChild.textContent)));
-document.getElementById("enterprise").querySelectorAll("div.w3-center>div.w3-third>ul.w3-ul").forEach(item => item.lastElementChild.firstElementChild.addEventListener("click", () => openModalSignUp(item.firstElementChild.textContent)));
+document.getElementById("enterprise").querySelectorAll("div.w3-row-padding > div.w3-col > div.w3-card > div.w3-container").forEach(item => item.lastElementChild.addEventListener("click", () => openModalContact(item.firstElementChild.textContent)));
+document.getElementById("enterprise").querySelectorAll("div.w3-center > div.w3-third > ul.w3-ul").forEach(item => item.lastElementChild.firstElementChild.addEventListener("click", () => openModalSignUp(item.firstElementChild.textContent)));
 document.getElementById("products").querySelectorAll("img").forEach(item => item.addEventListener("click", () => openModalImage(item)));
-document.getElementById("about").querySelectorAll("div>div.w3-row-padding>div.w3-half>ul.w3-ul").forEach(item => item.lastElementChild.firstElementChild.addEventListener("click", () => openModalSignUp(item.firstElementChild.textContent)));
+document.getElementById("products").querySelector("div.w3-center > button.w3-button").addEventListener("click", () => loadMore());
+document.getElementById("products").querySelector("div.w3-center > div.w3-bar > button.w3-bar-item:first-of-type").addEventListener("click", () => showPage(pageIndex - 1));
+document.getElementById("products").querySelectorAll("div.w3-center > div.w3-bar > button.w3-bar-item:not(:first-of-type):not(:last-of-type)").forEach((item, index) => item.addEventListener("click", () => showPage(index)));
+document.getElementById("products").querySelector("div.w3-center > div.w3-bar > button.w3-bar-item:last-of-type").addEventListener("click", () => showPage(pageIndex + 1));
+document.getElementById("about").querySelectorAll("div > div.w3-row-padding > div.w3-half > ul.w3-ul").forEach(item => item.lastElementChild.firstElementChild.addEventListener("click", () => openModalSignUp(item.firstElementChild.textContent)));
 document.getElementById("mdlDownload").querySelector("button").addEventListener("click", () => toggleDisplayById("mdlDownload"));
 document.getElementById("mdlContact").querySelector("button").addEventListener("click", () => toggleDisplayById("mdlContact"));
-document.getElementById("mdlSignUp").querySelector("button").addEventListener("click", () => toggleDisplayById("mdlSignUp"));
 document.getElementById("mdlImage").querySelector("button").addEventListener("click", () => toggleDisplayById("mdlImage"));
 
 // Slideshow
+const divHome = document.getElementById("productHero");
+const downloadDivs = document.querySelectorAll("div#productHero > div.w3-display-left");
+const takeTourDivs = document.querySelectorAll("div#productHero > div.w3-display-right");
 let slideIndex = 0;
-plusDivs(0);
+plusSlides(0);
+
+// Load More
+const gridImages1 = document.querySelectorAll("div#products > div.w3-row > div.w3-col");
+const btnLoadMore = document.querySelector("div#products > div.w3-center > button.w3-button");
+loadMore();
+
+// Pagination
+const pageSize = 4;
+const gridImages2 = document.querySelectorAll("div#products > div.w3-row-padding > div.w3-col");
+const barItems = document.querySelectorAll("div#products > div.w3-center > div.w3-bar > button.w3-bar-item:not(:first-of-type):not(:last-of-type)");
+const totalPages = Math.ceil(gridImages2.length / pageSize);
+let pageIndex = 0;
+showPage(pageIndex);
 
 /**
- * Moves the slideshow forward or backward by the specified number of slides. It updates the background image of the "product_img" div and displays the corresponding slide based on the current slide index.
+ * Moves the slideshow forward or backward by the specified number of slides. It updates the background image of the "productHero" div and displays the corresponding slide based on the current slide index.
  * @param {number} n - The number of slides to move forward (positive) or backward (negative) in the slideshow.
  */
-function plusDivs(n) {
-    const divHome = document.getElementById("productSlide");
-    const divBackgrounds = divHome.getElementsByClassName("w3-animate-opacity");
-    slideIndex = (slideIndex + n) % divBackgrounds.length;
-    for (const div of divBackgrounds) {
-        div.style.display = "none";
-    }
+function plusSlides(n) {
+    slideIndex = (slideIndex + n) % downloadDivs.length;
+
     switch (slideIndex) {
         case 0:
-            divHome.style.backgroundImage = "url('https://www.w3schools.com/w3images/app.jpg')";
+            divHome.style.backgroundImage = "url('./img/product_hero_slider_tech_background_1.webp')";
             break;
         case 1:
-            divHome.style.backgroundImage = "url('https://www.w3schools.com/w3images/app2.jpg')";
+            divHome.style.backgroundImage = "url('./img/product_hero_slider_tech_background_2.webp')";
             break;
         case 2:
-            divHome.style.backgroundImage = "url('https://www.w3schools.com/w3images/app4.jpg')";
+            divHome.style.backgroundImage = "url('./img/product_hero_slider_tech_background_3.webp')";
             break;
         default:
             break;
     }
-    divBackgrounds[slideIndex].style.display = "inline";
+
+    for (const div of downloadDivs) {
+        div.classList.remove("w3-show");
+        div.classList.add("w3-hide");
+    }
+    downloadDivs[slideIndex].classList.remove("w3-hide");
+    downloadDivs[slideIndex].classList.add("w3-show");
+
+    for (const div of takeTourDivs) {
+        div.classList.remove("w3-show");
+        div.classList.add("w3-hide");
+    }
+    takeTourDivs[slideIndex].classList.remove("w3-hide");
+    takeTourDivs[slideIndex].classList.add("w3-show");
+
+    divHome.classList.remove("w3-animate-opacity");
+    requestAnimationFrame(() => {
+        // Trigger a reflow to restart the animation
+        // void divHome.offsetWidth;
+        divHome.classList.add("w3-animate-opacity");
+    });
+}
+
+/**
+ * Loads more images into the grid based on the current viewport width and the number of images already shown. It calculates the appropriate page size based on the screen width and displays additional hidden images accordingly. If there are no more hidden images to show, it disables the "Load More" button.
+ */
+function loadMore() {
+    const shownImages = Array.from(gridImages1).filter(item => item.classList.contains("w3-show"));
+    const hiddenImages = Array.from(gridImages1).filter(item => item.classList.contains("w3-hide"));
+    const width = window.innerWidth || document.documentElement.clientWidth || document.body.clientWidth;
+    let pageSize;
+    if (width <= 600) {
+        pageSize = 2;
+    } else if (width <= 992) {
+        pageSize = 3;
+    } else {
+        pageSize = 4;
+    }
+    const imagesToShow = hiddenImages.slice(0, pageSize - shownImages.length % pageSize);
+
+    imagesToShow.forEach(divImage => {
+        divImage.classList.remove("w3-hide");
+        divImage.classList.add("w3-show");
+    });
+
+    if (hiddenImages.length <= pageSize) {
+        btnLoadMore.disabled = true;
+    }
+}
+
+/**
+ * Displays a specific page of images in the grid based on the provided index. It calculates the start and end indices for the images to display and updates their visibility accordingly. It also updates the pagination bar to highlight the current page.
+ * @param {int} index - The index of the page to display. If the index is greater than 0, it will display the specified page. If the index is less than or equal to 0, it will calculate the page index based on the total number of pages and display the corresponding page.
+ */
+function showPage(index) {
+    pageIndex = (index > 0 ? index : totalPages + index % totalPages) % totalPages;
+    const startIndex = pageIndex * pageSize;
+    const endIndex = startIndex + pageSize;
+
+    gridImages2.forEach((divImage, index) => {
+        if (index >= startIndex && index < endIndex) {
+            divImage.classList.remove("w3-hide");
+            divImage.classList.add("w3-show");
+        } else {
+            divImage.classList.remove("w3-show");
+            divImage.classList.add("w3-hide");
+        }
+    });
+
+    barItems.forEach(item => item.classList.remove("w3-theme-gradient"));
+    barItems[pageIndex].classList.add("w3-theme-gradient");
 }
 
 /**
@@ -69,7 +154,7 @@ function toggleClassesById(id, classes, focus) {
     const element = document.getElementById(id);
     const classNames = classes.split(" ").filter(Boolean);
     const classNamesContains = classNames.every(className => element.classList.contains(className));
-    classNames.forEach((className) => {
+    classNames.forEach(className => {
         if (!element.classList.contains(className)) {
             element.classList.add(className);
         } else {
@@ -85,30 +170,14 @@ function toggleClassesById(id, classes, focus) {
     }
 }
 
+/**
+ * Opens a modal to display the contact name. The modal will show the contact name in a designated element.
+ * @param {string} contact - The contact name to be displayed in the modal. The modal will show the contact name in a designated element.
+ */
 function openModalContact(contact) {
-    document.getElementById("mdlContact").querySelector("span").innerHTML = contact;
+    document.getElementById("mdlContact").querySelector("span:not(.material-symbols-outlined)").lastChild.textContent = `${contact}`;
     toggleDisplayById("mdlContact");
 }
-
-function openModalSignUp(plan) {
-    document.getElementById("mdlSignUp").querySelector("span").innerHTML = `${plan} Plan`;
-    toggleDisplayById("mdlSignUp");
-}
-
-document.getElementById("inpDoB").addEventListener("input", (event) => {
-    const date = new Date();
-    const yearMin = date.getFullYear() - 120;
-    const yearMax = date.getFullYear() - 18;
-    const formater = new Intl.DateTimeFormat("en-CA", { year: "numeric", month: "2-digit", day: "2-digit", timeZone: Intl.DateTimeFormat().resolvedOptions().timeZone });
-
-    event.currentTarget.min = formater.format(date.setFullYear(yearMin));
-    event.currentTarget.max = formater.format(date.setFullYear(yearMax));
-});
-
-document.getElementById("inpPwd").addEventListener("input", (event) => {
-    const confirmPassword = document.getElementById("inpCPwd");
-    confirmPassword.pattern = event.currentTarget.value;
-});
 
 /**
  * Opens a modal to display the clicked image and its alt text. The modal will show the image's source and alt text in designated elements.
@@ -116,7 +185,7 @@ document.getElementById("inpPwd").addEventListener("input", (event) => {
  */
 function openModalImage(image) {
     document.getElementById("imgImage").src = image.src;
-    document.getElementById("pImage").innerHTML = image.alt;
+    document.getElementById("pImage").textContent = image.alt;
     toggleDisplayById("mdlImage");
 }
 
@@ -144,7 +213,7 @@ function searchText(a) {
 /**
  * Event listener to close the navBlock when clicking outside of it.
  */
-document.addEventListener("click", (event) => {
+document.addEventListener("click", event => {
     const navBlock = document.getElementById("navBlock");
     const btnNavBlock = document.getElementById("btnNavBlock");
     if (navBlock && navBlock !== event.target && !navBlock.contains(event.target) &&
@@ -155,14 +224,51 @@ document.addEventListener("click", (event) => {
 });
 
 /**
- * Scroll event listener to show/hide navBar and btnGoToTop based on scroll position.
+ * Event listener to observe sections and highlight corresponding navigation links when they are in view.
+ */
+document.addEventListener("DOMContentLoaded", () => {
+    const sections = document.querySelectorAll("body > div.w3-display-container, body > div.w3-container");
+    const navBarLinks = document.querySelectorAll("div#navBar a[href]");
+    const navBlockLinks = document.querySelectorAll("div#navBlock a[href]");
+
+    const options = {
+        root: null, // Observ the browser viewport
+        rootMargin: "0px",
+        threshold: 0.1 // Trigger when 10% of the section is visible
+    };
+
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                // Remove 'active' class from all nav links
+                navBarLinks.forEach(item => item.classList.remove("w3-theme-gradient"));
+                navBlockLinks.forEach(item => item.classList.remove("w3-theme-gradient"));
+
+                // Get the ID of the currently visible section and find the corresponding nav link
+                const id = entry.target.getAttribute("id").replace("Hero", "");
+                const navBarLink = document.querySelector(`div#navBar a[href="#${id}"]`);
+                const navBlockLink = document.querySelector(`div#navBlock a[href="#${id}"]`);
+
+                // Add 'active' class to the corresponding nav link
+                navBarLink?.classList.add("w3-theme-gradient");
+                navBlockLink?.classList.add("w3-theme-gradient");
+            }
+        });
+    }, options);
+
+    // Enable the observer for each section
+    sections.forEach(item => observer.observe(item));
+});
+
+/**
+ * Event listener for scroll events to toggle the visibility of the navigation bar and "Go to Top" button based on the scroll position.
  */
 const navBar = document.getElementById("navBar");
 const btnGoToTop = document.getElementById("btnGoToTop");
 window.onscroll = () => {
     requestAnimationFrame(() => {
         const h = window.innerHeight - navBar.offsetHeight;
-        // Check if the user has scrolled down more than the height of the viewport minus the height of the navBar
+        // Check if the scroll position is greater than the height of the viewport minus the navBar height
         if (document.documentElement.scrollTop > h || document.body.scrollTop > h) {
             // document.documentElement.scrollTop for Chrome, Firefox, IE and Opera and document.body.scrollTop for Safari
             if (!navBar.classList.contains("w3-card") && !btnGoToTop.classList.contains("w3-show")) {
@@ -176,4 +282,4 @@ window.onscroll = () => {
             }
         }
     });
-}
+};
