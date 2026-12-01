@@ -1,3 +1,3 @@
 chrome.runtime.onInstalled.addListener(() => {
-    console.log("Extension installed successfully!");
+    console.log('Extension installed successfully!');
 });
