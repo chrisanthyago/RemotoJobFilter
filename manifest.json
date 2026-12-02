@@ -1,26 +1,32 @@
 {
     "manifest_version": 3,
-    "name": "Extension for RemotoJob.com",
-    "description": "A Chrome extension for filter jobs from RemotoJob.com",
-    "version": "1.0",
+    "name": "Filter and Sort Jobs on RemotoJob.com",
+    "description": "A Chrome extension that filters and sorts job listings on RemotoJob.com based on professional skills. The extension will provide a user-friendly interface for users to input their preferences and will display the filtered job listings in a clear and organized manner.",
+    "version": "1.0.0",
+    "icons": {
+        "16": "icons/digital_nomad_16.png",
+        "48": "icons/digital_nomad_48.png",
+        "128": "icons/digital_nomad_128.png"
+    },
     "background": {
         "service_worker": "./background.js",
-        "_comment": "Define the background script that will run in the background. In this case, `background.js` is the script that will handle events and background logic for the extension. The link is displayed at `chrome://extensions/`: service worker"
+        "_comment": "Define the background script that will run in the background and handle events such as filtering jobs based on professional skills."
     },
     "content_scripts": [
         {
             "matches": ["https://web.archive.org/web/20260829233225/https://remotojob.com/"],
             "js": ["./content.js"],
-            "_comment": "Define the script to be injected into pages matching the specified URL. In this case, it is injected into the RemotoJob.com homepage. The content.js script will run within the context of the web page."
+            "_comment": "Define the content script that will be injected into the RemotoJob.com page to filter jobs based on professional skills."
         }
     ],
     "action": {
         "default_popup": "./popup/index.html",
         "default_icon": {
-            "32": "./icons/work_wireless_32.ico",
-            "48": "./icons/work_wireless_48.ico",
-            "128": "./icons/work_wireless_128.ico"
+            "16": "icons/digital_nomad_16.png",
+            "24": "icons/digital_nomad_24.png",
+            "32": "icons/digital_nomad_32.png",
+            "48": "icons/digital_nomad_48.png"
         },
-        "_comment": "Define the extension's behavior, which includes a popup and an icon. The index.html popup will appear when the user clicks the extension icon. Icons are specified in different sizes to accommodate display requirements."
+        "_comment": "Define the default popup that will be displayed when the user clicks on the extension icon, and specify the default icon for the extension."
     }
 }
