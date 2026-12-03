@@ -1,0 +1,23 @@
+name: Create Release Zip
+
+on:
+  release:
+    types: [published]
+
+jobs:
+  build-and-release:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Zip the repository
+        run: zip -r RemotoJobFilter.zip . -x "*.git*" -x "*.github*" -x "RemotoJobFilter.zip"
+
+      - name: Upload Release Asset
+        uses: softprops/action-gh-release@v2
+        with:
+          files: RemotoJobFilter.zip

@@ -1,12 +1,12 @@
 {
     "manifest_version": 3,
-    "name": "Filter and Sort Jobs on RemotoJob.com",
+    "name": "RemotoJob Filter",
     "description": "A Chrome extension that filters and sorts job listings on RemotoJob.com based on professional skills. The extension will provide a user-friendly interface for users to input their preferences and will display the filtered job listings in a clear and organized manner.",
     "version": "1.0.0",
     "icons": {
-        "16": "icons/digital_nomad_16.png",
-        "48": "icons/digital_nomad_48.png",
-        "128": "icons/digital_nomad_128.png"
+        "16": "./icons/digital_nomad_16.png",
+        "48": "./icons/digital_nomad_48.png",
+        "128": "./icons/digital_nomad_128.png"
     },
     "background": {
         "service_worker": "./background.js",
@@ -20,12 +20,12 @@
         }
     ],
     "action": {
-        "default_popup": "./popup/index.html",
+        "default_popup": "./popup.html",
         "default_icon": {
-            "16": "icons/digital_nomad_16.png",
-            "24": "icons/digital_nomad_24.png",
-            "32": "icons/digital_nomad_32.png",
-            "48": "icons/digital_nomad_48.png"
+            "16": "./icons/digital_nomad_16.png",
+            "24": "./icons/digital_nomad_24.png",
+            "32": "./icons/digital_nomad_32.png",
+            "48": "./icons/digital_nomad_48.png"
         },
         "_comment": "Define the default popup that will be displayed when the user clicks on the extension icon, and specify the default icon for the extension."
     }
